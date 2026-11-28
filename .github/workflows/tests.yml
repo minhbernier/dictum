@@ -1,0 +1,28 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    # Apple Silicon runner: the speech models need MLX, which needs macOS 14 or later on arm64.
+    runs-on: macos-15
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        # What a new user gets from `uv sync`, and the same with the optional Claude add-on.
+        extras: ["", "--extra claude"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2  # v10.3.3
+      - name: Install
+        run: uv sync --locked ${{ matrix.extras }}
+      - name: Test (offline; never opens the mic or types into an app)
+        run: uv run --locked ${{ matrix.extras }} pytest -q

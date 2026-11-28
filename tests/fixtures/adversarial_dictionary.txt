@@ -1,0 +1,8 @@
+# a fixture dictionary for `dictum eval cleanup --dictionary`: aliases that are ordinary words
+Barry = berry
+Gemma = jemma
+Sonnet = to sauna, sonnit
+Fable
+Marcus
+Fastmail = fast mail
+Greta Dorsch = Greta Dosh
