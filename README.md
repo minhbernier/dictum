@@ -4,6 +4,10 @@
 
 Hold a key, speak, release. Clean text lands in whatever app has focus.
 
+![Dictum in 19 seconds: hold fn, speak, and clean text lands in the app you are in](docs/demo.gif)
+
+[Watch it with sound](docs/demo.mp4) (19 seconds).
+
 Dictum is a free, open-source dictation app for Apple Silicon Macs, in the style of Wispr Flow.
 Speech recognition runs on your Mac, and so does the cleanup step. Rules remove fillers and
 stutters, apply your dictionary and spoken formatting, and keep the speech model's own punctuation.
@@ -962,6 +966,7 @@ already released (a second signal quits at once). Ctrl-C in a terminal quits at 
   open-source dictation apps FluidVoice, VoiceInk, Handy, OpenWhispr and FreeFlow. No code was
   taken from those apps; the one vendored file is the Fluid Speech Pro loader from the model's
   own repository, as described above.
+- Music in the demo video: Sascha Ende ([ende.app](https://ende.app)), CC BY 4.0.
 
 ## Licence
 
