@@ -543,6 +543,37 @@ rebuild. If the certificate can't be made, the build signs ad-hoc and says so. W
 signature changes, for example on the first build with a new certificate, macOS asks for the
 permissions one last time.
 
+## Meetings (groundwork, not usable yet)
+
+Dictum is getting a local meeting recorder: start it, talk, stop it, and get a transcript and a
+summary that never leave your Mac. No bot joins the call and nothing is uploaded. **You cannot
+record a meeting yet.** What is in the code today is the base it will stand on:
+
+- **The meeting store** (`src/dictum/meetings.py`). One folder per meeting under
+  `~/.config/dictum/meetings/`, holding the audio (`mic.pcm`), the transcript
+  (`transcript.jsonl`) and a small `meta.json`. Folders are readable only by you. Audio and
+  transcript are append-only and `meta.json` is replaced in one step, so a crash mid-meeting
+  leaves a partial meeting you can still read, not a broken one.
+- **Long-audio transcription** (`src/dictum/meetings_transcribe.py`). It reads the recording in
+  chunks with a little overlap, so an hour of audio is never held in memory, and merges the
+  chunks into one transcript with a timestamp per line. It needs word timings, so it works with
+  the Fluid and Parakeet speech models and not with whisper.cpp.
+- **Three commands.** `dictum meetings list`, `dictum meetings show <id>` and
+  `dictum meetings rm <id>` (asks first; `--yes` skips the question). Until recording exists,
+  `list` prints "No meetings yet."
+
+Not built yet: recording from the menu, the summary, importing a transcript from a file, the
+other side of a call (system audio) and telling speakers apart. The first version will record
+the microphone only and say so.
+
+Tested with stand-ins only: no real recording has been through it. The chunk length, the overlap
+and the timing tolerances are first guesses, to be replaced after measuring on real recordings.
+Known rough edges: a meeting whose chunks disagree at a boundary by more than the tolerance
+fails as a whole instead of keeping the rest, and running the transcription again with `force`
+appends a second copy of the transcript.
+
+A meeting is a file, never a dictation: nothing here types or pastes into an app.
+
 ## Updating
 
 Dictum never checks for updates by itself. Choose **Settings → Check for Updates…** in the menu,
@@ -590,7 +621,8 @@ What each part removes:
 
 - `Dictum.app` and the login item (`--unregister-login`; you can also remove it in System Settings
   → General → Login Items).
-- `~/.config/dictum`: your settings, dictionary, snippets, cleanup instructions and API key file.
+- `~/.config/dictum`: your settings, dictionary, snippets, cleanup instructions and API key file
+  (and `meetings/`, once meetings can be recorded).
 - `~/.local/share/dictum`: your history, kept recordings and any crash-recovery recording.
 - `~/.cache/dictum`: Claude Code's scratch folders, when you used that option.
 - The three logs, and the app's saved preferences (`defaults delete`).

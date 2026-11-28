@@ -87,6 +87,24 @@ def test_commands_other_than_bench_never_import_the_bench_module(argv):
     assert subprocess.run([sys.executable, "-c", code], env=env).returncode == 0
 
 
+def test_meetings_cli_lists_and_shows_a_fabricated_meeting(capsys):
+    from dictum import meetings as mtg
+
+    store = mtg.Meetings()
+    mid = store.start()
+    store.append_transcript(mid, [mtg.TranscriptRecord(0.0, 1.0, None, "hello there")])
+    store.stop(mid)
+    cli._meetings(cli.build_parser().parse_args(["meetings", "list"]))
+    listed = capsys.readouterr().out
+    assert mid in listed and "1 lines" in listed and "hello" not in listed
+    cli._meetings(cli.build_parser().parse_args(["meetings", "show", mid]))
+    assert "hello there" in capsys.readouterr().out
+    cli._meetings(cli.build_parser().parse_args(["meetings", "rm", mid, "--yes"]))
+    assert capsys.readouterr().out.strip() == "deleted" and store.list() == []
+    cli._meetings(cli.build_parser().parse_args(["meetings", "rm", mid, "--yes"]))
+    assert capsys.readouterr().out.strip() == "no such meeting"
+
+
 def test_bench_still_gets_its_arguments():
     args = cli.build_parser(["bench"]).parse_args(["bench", "--e2e"])
     assert args.cmd == "bench" and args.e2e

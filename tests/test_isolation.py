@@ -3,7 +3,7 @@ Mac's live state. These check that it does, path by path, so a new data path tha
 misses fails here instead of reading (or writing) someone's real files."""
 from pathlib import Path
 
-from dictum import config, focus, history, injector, localclean, maxclean, onboarding, spool, update
+from dictum import config, focus, history, injector, localclean, maxclean, meetings, onboarding, spool, update
 from dictum.config import Config
 from dictum.textrules import Snippets
 
@@ -24,6 +24,7 @@ def test_every_data_path_is_inside_the_tests_own_folder(tmp_path):
         "globe-key marker": onboarding._marker(),
         "history (and dictum history)": history.History(keep_audio=0).folder,
         "crash spool": spool.Spool(threaded=False).folder,
+        "meetings": meetings.MEETINGS_DIR,
         "Claude session folders": maxclean.MaxCleaner(size=1)._data_dir,
         "model handover note": localclean.HANDOVER_PATH,
         "editor workspaces": focus.APP_SUPPORT,

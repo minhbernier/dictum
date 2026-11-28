@@ -42,6 +42,10 @@ def build_parser(argv: list[str] | None = None) -> argparse.ArgumentParser:
     p.add_argument("--raw", action="store_true", help="show the text before fixes")
     p.add_argument("--limit", type=_limit, default=20, help="most to show, 1 to 10000 (default 20)")
     p.add_argument("--clear", action="store_true", help="delete every saved dictation and kept recording")
+    p = sub.add_parser("meetings", help="list local meetings and read their transcripts (nothing is uploaded)")
+    p.add_argument("action", nargs="?", choices=("list", "show", "rm"), default="list")
+    p.add_argument("id", nargs="?", help="meeting id for show and rm")
+    p.add_argument("--yes", action="store_true", help="delete without asking (rm)")
     p = sub.add_parser("levels", help="how loud your kept recordings are, to tune the microphone warnings")
     p.add_argument("--days", type=_days, default=None, help="only the last N days (default: all kept recordings)")
     p = sub.add_parser("update", help="update this copy of Dictum from its git remote (only when you run it)")
@@ -242,6 +246,9 @@ def main() -> None:
     elif cmd == "history":
         _history(args)
 
+    elif cmd == "meetings":
+        _meetings(args)
+
     elif cmd == "levels":
         from . import micquality
         from .config import Config
@@ -306,6 +313,52 @@ def _history(args) -> None:
             print("Apps in your history: " + ", ".join(sorted({hist._CONTROL.sub(" ", str(e.app)) for e in entries if e.app})), file=sys.stderr)
         return
     print(hist.render(found, raw=args.raw))
+
+
+def _meetings(args) -> None:
+    """Read meeting folders on this Mac. Nothing is uploaded and nothing is inserted anywhere."""
+    from . import meetings as mtg
+
+    store = mtg.Meetings()
+    if args.action == "list":
+        rows = store.list()
+        if not rows:
+            print("No meetings yet.", file=sys.stderr)
+            return
+        for m in rows:
+            dur = f"{m.duration_s:.0f}s" if m.duration_s is not None else "?"
+            partial = " (partial)" if m.is_partial else ""
+            print(f"{m.id}  {m.source:6s}  {m.status:12s}  {dur:>6s}  {m.transcript_lines} lines{partial}")
+        return
+    if not args.id:
+        sys.exit(f"give a meeting id: dictum meetings {args.action} <id>")
+    if args.action == "show":
+        try:
+            m = store.load_meta(args.id)
+        except (OSError, ValueError) as exc:
+            sys.exit(f"no such meeting: {exc}")
+        print(f"{m.id}  {m.source}  {m.status}  {m.duration_s or 0:.0f}s")
+        if m.error:
+            print(f"error: {m.error}")
+        records = store.load_transcript(args.id)
+        if not records:
+            print("(no transcript yet)")
+        for rec in records:
+            print(f"[{rec.start_s:7.1f}s] {rec.text}")
+        return
+    if not args.yes:
+        try:
+            answer = input(f"Delete meeting {args.id}? [y/N] ")
+        except EOFError:
+            answer = ""
+        if answer.strip().lower() not in ("y", "yes"):
+            print("not deleted")
+            return
+    try:
+        deleted = store.rm(args.id)
+    except ValueError as exc:
+        sys.exit(f"not deleted: {exc}")
+    print("deleted" if deleted else "no such meeting")
 
 
 def _eval(args) -> None:

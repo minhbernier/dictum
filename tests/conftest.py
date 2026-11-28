@@ -15,8 +15,8 @@ import pytest
 import Quartz
 import sounddevice
 
-from dictum import (asrhelper, busy, config, focus, history, injector, localclean, maxclean, permissions, recorder, spool,
-                    update)
+from dictum import (asrhelper, busy, config, focus, history, injector, localclean, maxclean, meetings, permissions,
+                    recorder, spool, update)
 
 
 @pytest.fixture(autouse=True)
@@ -30,6 +30,7 @@ def isolate_offline_tests(tmp_path, monkeypatch, request):
     monkeypatch.setattr(config, 'LOG_PATH', tmp_path / 'logs' / 'dictum.log')    # stats, the menu digest
     monkeypatch.setattr(history, 'HISTORY_DIR', tmp_path / 'data')              # history, `dictum history`
     monkeypatch.setattr(spool, 'SPOOL_DIR', tmp_path / 'data' / 'spool')
+    monkeypatch.setattr(meetings, 'MEETINGS_DIR', tmp_path / 'meetings')       # meeting folders
     monkeypatch.setattr(maxclean, 'DATA_DIR', tmp_path / 'cache')
     monkeypatch.setattr(localclean, 'HANDOVER_PATH', tmp_path / 'model-handover')
     monkeypatch.setattr(focus, 'APP_SUPPORT', tmp_path / 'Application Support')
