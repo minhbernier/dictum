@@ -1,0 +1,26 @@
+name: astronomy
+terms:
+Betelgeuse; Aldebaran; Antares; Arcturus; Altair; Fomalhaut; Alcyone; Alnilam
+Alnitak; Mintaka; Bellatrix; Sirius; Procyon; Canopus; Achernar; Capella
+Denebola; Alioth; Alkaid; Thuban; Alphard; Regulus; Pollux; Castor
+Polaris; Mimosa; Alpha Centauri; Proxima Centauri; Barnard's Star; Eltanin; Rasalhague; Sadalsuud
+Sadalmelik; Zubenelgenubi; Zubeneschamali; Algieba; Alphecca; Mirfak; Alpheratz; Andromeda
+Eridanus; Orion Nebula; Crab Nebula; Horsehead Nebula; Pillars of Creation; Pleiades; Magellanic Cloud; Andromeda Galaxy
+quasar; pulsar; magnetar; blazar; supernova; hypernova; kilonova; planetary nebula
+protostar; brown dwarf; red giant; white dwarf; neutron star; Cepheid variable; RR Lyrae; Wolf-Rayet
+T Tauri; Hertzsprung-Russell diagram; main sequence; Chandrasekhar limit; Schwarzschild radius; Hawking radiation; event horizon; singularity
+accretion disk; gravitational lensing; Einstein ring; gravitational waves; redshift; blueshift; Hubble constant; Hubble tension
+cosmic microwave background; nucleosynthesis; recombination; cosmological constant; baryon acoustic oscillations; Friedmann equations; Olbers' paradox; Lagrange point
+Roche limit; Hill sphere; heliosphere; heliopause; termination shock; solar wind; coronal mass ejection; chromosphere
+photosphere; corona; helioseismology; aurora borealis; aurora australis; zodiacal light; gegenschein; airglow
+noctilucent clouds; Van Allen belts; perihelion; aphelion; perigee; apogee; ecliptic; equinox
+solstice; precession; nutation; azimuth; declination; right ascension; meridian; zenith
+parallax; parsec; syzygy; Hipparcos; Arecibo; Voyager; Apollo; Chandrayaan
+Tianwen; Hayabusa; OSIRIS-REx; Rosetta; Philae; Kepler's laws; Hipparchus; Herschel
+Messier; Huygens; Chandrasekhar; Schwarzschild; Lemaître; Ganymede; Callisto; Europa
+Enceladus; Triton; Charon; Phobos; Deimos; Haumea; Makemake; Pallas
+Chiron; Arrokoth; Jovian; Saturnian; Galilean moons; Great Red Spot; terrestrial planet; gas giant
+ice giant; exoplanet; radial velocity; spectroscopy; spectrograph; photometry; astrometry; interferometry
+coronagraph; adaptive optics; Cassegrain
+common:
+galaxy galaxies telescope telescopes orbit orbits planet planets star stars moon moons comet comets asteroid asteroids nebula constellation constellations cosmic cosmos universe solar lunar stellar astronomy astronomers astronomer spacecraft mission satellite satellites gravity gravitational celestial sky eclipse mass luminosity light-years radiation spectrum

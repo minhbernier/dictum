@@ -1,0 +1,50 @@
+name: economics
+terms:
+Pareto efficiency; Pareto optimal; Pareto improvement; Nash equilibrium
+Bayesian Nash equilibrium; subgame perfect equilibrium; Cournot competition
+Bertrand competition; Stackelberg competition; Edgeworth box; Giffen good; Veblen good
+Pigouvian tax; Coase theorem; Ricardian equivalence; Heckscher-Ohlin model
+Stolper-Samuelson theorem; Rybczynski theorem; Solow-Swan model; Solow residual
+Ramsey-Cass-Koopmans model; Harrod-Domar model; Phillips curve; Laffer curve; Kuznets curve
+Lorenz curve; Gini coefficient; Engel curve; Okun's law; Say's law; Gresham's law
+Goodhart's law; Lucas critique; Taylor rule; Fisher equation; Keynesian; Marshallian; Hicksian
+Walrasian; Schumpeterian; Austrian school; Minsky moment; Modigliani-Miller theorem
+Mundell-Fleming model; Balassa-Samuelson effect; Sonnenschein-Mantel-Debreu theorem
+Arrow-Debreu model; Arrow's impossibility theorem; Hotelling's lemma; Shephard's lemma
+Roy's identity; Slutsky equation; Lerner index; Herfindahl-Hirschman index; Leontief paradox
+Leontief inverse; Prebisch-Singer hypothesis; Hodrick-Prescott filter; Diamond-Dybvig model
+Kaldor-Hicks efficiency; Lindahl equilibrium; Bellman equation; Euler equation; Cobb-Douglas
+Kondratiev wave; Malthusian trap; Rawlsian; prisoner's dilemma; Shapley value
+Gale-Shapley algorithm; Vickrey auction; lemons problem; Easterlin paradox; Ellsberg paradox
+Allais paradox; Jevons paradox; Gibson's paradox; Braess's paradox; Scitovsky paradox
+Feldstein-Horioka puzzle; Lucas paradox; Dutch disease; Tobin's q; Baumol's cost disease
+Gibrat's law; Wicksellian; Böhm-Bawerk; Knightian uncertainty; Arrow-Pratt
+von Neumann-Morgenstern; St. Petersburg paradox; Harris-Todaro model; Mincer equation
+Heckman correction; Hausman test; Chow test; Granger causality; Pigou effect; Keynes effect
+monopsony; oligopoly; oligopsony; monopolistic competition; duopoly; inelastic
+indifference curve; marginal rate of substitution; isoquant; isocost; deadweight loss
+externality; externalities; endogenous; exogenous; stagflation; disinflation; deflation
+hyperinflation; macroeconomics; microeconomics; econometrics; counterfactual; arbitrage
+autarky; tâtonnement; ceteris paribus; fungible; mercantilism; physiocrat; laissez-faire
+quasi-rent; rent-seeking; moral hazard; adverse selection; principal-agent problem
+asymmetric information; tacit collusion; dominant strategy; minimax; maximin
+allocative efficiency; productive efficiency; X-inefficiency; consumer surplus
+producer surplus; protectionism; devaluation; seigniorage; monetarism; monetarist; Keynesianism
+neoclassical; neoliberalism; heterodox; quantitative easing; liquidity trap; crowding out
+sticky wages; menu costs; hysteresis; rational expectations; adaptive expectations
+real business cycle; steady state; golden rule; endogenous growth; human capital
+total factor productivity; purchasing power parity; terms of trade; balance of payments
+sterilization; numéraire; ordinal utility; cardinal utility; opportunity cost; sunk cost
+transaction costs; public good; excludable; nonrival; rivalrous; tragedy of the commons
+free rider; median voter; logrolling; instrumental variable; difference-in-differences
+panel data; endogeneity; simultaneity; two-stage least squares; heteroskedasticity-robust
+unit root; Nash bargaining; backward induction; mixed strategy; pure strategy; contract curve
+production possibility frontier; comparative statics; general equilibrium; partial equilibrium
+accelerator effect; IS-LM model; impossible trinity; Bretton Woods; bandwagon effect
+snob effect; endowment effect; prospect theory; loss aversion; hyperbolic discounting
+bounded rationality; behavioral economics
+common:
+inflation equilibrium supply demand elasticity utility fiscal monetary macroeconomic
+microeconomic consumer producer surplus tariff trade deficit unemployment economist monopoly
+marginal multiplier recession productivity welfare scarcity
+elasticity capitalism subsidy taxation equilibria inflationary stimulus austerity

@@ -685,3 +685,22 @@ def test_live_final_latches_hidden_and_blocked_password_field_still_copies(monke
     s.diverted = "blocked"
     p._dictation_over(s)
     assert copied == ["my secret"] and notes
+
+
+def test_a_short_dictation_with_a_misheard_topic_term_still_goes_to_the_model(monkeypatch):
+    """Every word of "icon value" is a real word, so the gate would paste it as it is. On a
+    math screen it is a likely mishearing: the model must see it. The topic alone is no reason."""
+    from dictum.focus import Focus
+
+    p, tr = make_pipeline()
+    p.cleaner = CountingCleaner()
+    monkeypatch.setattr(pipeline_mod, "spelled_right", lambda w: True)
+    monkeypatch.setattr(pipeline_mod.threading, "Thread", lambda target, args=(), **kw: type(
+        "T", (), {"start": lambda self: target(*args)})())      # the focus read finishes at once
+    p.capture_focus = lambda read_screen=True: Focus(app="Notes", topic="mathematics")
+    for said, pasted in (("Find the icon value.", ["MODEL: Find the icon value."]),
+                         ("Commit the change.", ["Commit the change."])):
+        tr.text = said
+        p.begin_paste()
+        drain(p)
+        assert paste_run(monkeypatch, p, raw_app="Notes") == pasted

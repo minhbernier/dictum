@@ -1,0 +1,27 @@
+name: music theory
+terms:
+Ionian; Dorian; Phrygian; Lydian; Mixolydian; Aeolian; Locrian; pentatonic
+chromatic; diatonic; enharmonic; octatonic; harmonic minor; melodic minor; mediant; subdominant
+dominant; leading tone; tritone; Neapolitan sixth; augmented sixth; Picardy third; Tierce de Picardie; deceptive cadence
+perfect authentic cadence; Phrygian cadence; modulation; secondary dominant; circle of fifths; cadential six-four; appoggiatura; acciaccatura
+mordent; glissando; portamento; fioritura; melisma; coloratura; arpeggio; ostinato
+tremolo; vibrato; pizzicato; col legno; sul ponticello; spiccato; staccato; legato
+tenuto; marcato; sforzando; fortissimo; pianissimo; mezzo forte; mezzo piano; crescendo
+diminuendo; decrescendo; Allegretto; Andantino; Adagietto; Larghetto; Prestissimo; Maestoso
+Cantabile; Espressivo; Appassionato; Agitato; Con brio; Con fuoco; Con moto; Scherzando
+Giocoso; Sostenuto; Tranquillo; Pesante; Sotto voce; Mezza voce; accelerando; ritardando
+rallentando; ritenuto; allargando; stringendo; rubato; da capo; dal segno; al fine
+fermata; attacca; ad libitum; poco a poco; subito; morendo; calando; smorzando
+perdendosi; sonata; sonatina; scherzo; minuet; passacaglia; chaconne; toccata
+nocturne; prelude; impromptu; bagatelle; capriccio; divertimento; serenade; concerto grosso
+ritornello; exposition; development; recapitulation; Alberti bass; basso continuo; figured bass; counterpoint
+invertible counterpoint; stretto; cantus firmus; isorhythm; hemiola; syncopation; polyrhythm; anacrusis
+tresillo; habanera; son clave; Gregorian chant; plainchant; organum; madrigal; Lieder
+bel canto; leitmotif; Sprechgesang; Klangfarbenmelodie; twelve-tone; serialism; dodecaphonic; atonality
+polytonality; bitonality; microtonal; quarter tone; just intonation; equal temperament; meantone; Pythagorean tuning
+well-tempered; violin; bassoon; contrabassoon; clarinet; euphonium; marimba; vibraphone
+theremin; saxophone; cornet; hurdy-gurdy; compression; sidechain; convolution; flanger
+phaser; arpeggiator; vocoder; wavetable; granular synthesis; subtractive synthesis; frequency modulation; oscillator
+envelope; sidebanding
+common:
+chord chords melody melodies tempo octave harmony rhythm rhythms notes scale scales key beat beats bass treble clef staff measure measures interval intervals tonality major minor triad triads orchestra symphony composer composition cadence timbre pitch tuning instrument instruments piano guitar drums vocal

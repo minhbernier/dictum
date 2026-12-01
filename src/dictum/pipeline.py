@@ -23,6 +23,7 @@ import numpy as np
 
 from . import busy, control
 from . import focus as focus_mod
+from . import topics as topics_mod
 from . import injector, live, normalize, rawmode, spoken
 from . import generate as generate_mod
 from . import redo as redo_mod
@@ -1030,6 +1031,9 @@ class Pipeline:
             return tidied, "rules"
         limit = self.config.skip_model_max_words
         why = normalize.needs_model(tidied, gate_terms, spelled_right, limit) if limit > 0 and gate else "always"
+        if not why and found is not None and topics_mod.mishearings(
+                tidied, getattr(found, "topic", ""), getattr(found, "learned", ())):
+            why = "topic term"      # every word is a real word ("icon value"), but the screen says otherwise
         if private or injector.secure_input_active():
             extra["private"] = True   # a password field: the text must not go to a cloud model
         if why or not self.config.cleanup_enabled:

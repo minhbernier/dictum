@@ -230,7 +230,9 @@ class DictumApp(rumps.App):
                                  user_input_kind=lambda: self.listener.last_user_input_kind,
                                  edit_reenables=lambda: self.listener.edit_reenables)
         self.typer.on_session_end = self.pipeline._live_done
-        self.pipeline.capture_focus = focus.capture
+        self.pipeline.capture_focus = lambda read_screen=True: focus.capture(
+            read_screen=read_screen, topic_terms=self.config.topic_terms,
+            learn_terms=self.config.learn_screen_terms)
         self.history = History(keep_audio=self.config.history_keep_audio) if self.config.history_enabled else None
         self.pipeline.history = self.history
         self.pipeline.spool = self.spool

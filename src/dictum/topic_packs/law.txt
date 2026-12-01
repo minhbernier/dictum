@@ -1,0 +1,31 @@
+# Law subject pack (US and UK usage). See FORMAT.md.
+name: law
+terms:
+habeas corpus; voir dire; amicus curiae; certiorari; mandamus; subpoena; subpoena duces tecum; duces tecum; affidavit; estoppel
+promissory estoppel; res judicata; res ipsa loquitur; stare decisis; prima facie; mens rea; actus reus; corpus delicti; quantum meruit; quid pro quo
+nolo contendere; nolle prosequi; pro bono; sua sponte; sub judice; sine die; ex parte; in camera; in limine; motion in limine
+in loco parentis; in flagrante delicto; ipso facto; ab initio; bona fide; mala fide; caveat emptor; de facto; de jure; de novo
+de minimis; ejusdem generis; erga omnes; ex post facto; ex gratia; ex officio; forum non conveniens; functus officio; guardian ad litem; ipse dixit
+jus cogens; jus soli; jus sanguinis; lis pendens; locus standi; malum in se; malum prohibitum; mutatis mutandis; nemo dat; non compos mentis
+compos mentis; noscitur a sociis; obiter dictum; ratio decidendi; per curiam; per stirpes; per capita; persona non grata; pari passu; pendente lite
+posse comitatus; quo warranto; rebus sic stantibus; respondeat superior; scienter; scire facias; seriatim; sui generis; sui juris; supersedeas
+terra nullius; ultra vires; intra vires; fieri facias; felo de se; ferae naturae; replevin; detinue; trover; assumpsit
+novation; laches; cy-près; mesne profits; chose in action; in personam; quasi in rem; nunc pro tunc; pro tanto
+res nullius; ne exeat; non est factum; novus actus interveniens; in extremis; inter alia; inter vivos; mortis causa; donatio mortis causa; ad litem
+testamentary; intestate; intestacy; probate; codicil; bequest; devisee; legatee; executrix; remainderman
+fee simple; fee tail; tenancy in common; joint tenancy; easement; profit à prendre; lessee; lessor; mortgagor; mortgagee
+bailor; bailee; bailment; tortfeasor; vicarious liability; Donoghue v Stevenson; Rylands v Fletcher; Hadley v Baxendale; Carlill; Wednesbury
+Palsgraf; Marbury v. Madison; Miranda warning; Daubert standard; Batson challenge; Erie doctrine; Chevron deference; Mareva injunction; Anton Piller order; Norwich Pharmacal
+interlocutory; interrogatories; demurrer; arraignment; indictment; exculpatory; inculpatory; hearsay; adjudication; adjudicate
+adjudicator; arbitrator; injunction; garnishment; garnishee; remittitur; additur; escheat; emolument; attainder
+bill of attainder; jurisprudence; extradition; extraterritorial; indemnity; indemnify; indemnification; subrogation; rescission; repudiation
+force majeure; liquidated damages; unconscionable; unconscionability; parol evidence rule; statute of frauds; privity; undue influence; voidable; severability
+fiduciary; culpability; manslaughter; larceny; embezzlement; perjury; subornation; recidivism; allocution; plea bargain
+Alford plea; appellant; appellee; intervenor; interpleader; joinder; impleader; counterclaim; cross-claim; stipulation
+recusal; recuse; abstention; justiciability; ripeness; mootness; Chancery; King's Bench; Lord Chancellor; barrister
+solicitor; Inns of Court; Crown Court; Old Bailey; statutory instrument; corporate veil; alter ego; business judgment rule; Caremark
+Sherman Act; Clayton Act; antitrust; Hart-Scott-Rodino; receivership; Gideon; Terry stop; Brady material; Mirandize; Lochner
+common:
+plaintiff defendant defendants statute statutes court courts liability judge judges jury attorney attorneys counsel
+lawsuit litigation appeal appellate verdict ruling precedent damages jurisdiction trial criminal civil constitutional constitution
+evidence testimony witness sentence sentencing prosecution prosecutor claims negligence tort liable

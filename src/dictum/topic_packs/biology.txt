@@ -1,0 +1,39 @@
+# biology pack: spoken-word fixes for jargon the speech recognizer mishears.
+name: biology
+terms:
+Golgi apparatus; mitochondria; endoplasmic reticulum; lysosome; peroxisome; ribosome; chloroplast; cytoskeleton
+cytoplasm; nucleolus; centriole; centrosome; microtubule; microfilament; kinetochore; chromatin
+chromatid; centromere; telomere; telomerase; nucleosome; histone; euchromatin; heterochromatin
+cytokinesis; apoptosis; necrosis; autophagy; endocytosis; exocytosis; phagocytosis; pinocytosis
+aquaporin; phospholipid; glycolipid; glycoprotein; proteoglycan; peptidoglycan; chitin; lignin
+plasmodesmata; desmosome; integrin; cadherin; fibronectin; laminin; pyrimidine; deoxyribose
+helicase; primase; ligase; topoisomerase; polymerase; exonuclease; endonuclease; restriction enzyme
+transcription factor; spliceosome; operon; lac operon; anticodon; ribozyme; reverse transcriptase; Okazaki fragment
+Shine-Dalgarno sequence; ubiquitin; proteasome; chaperone; chaperonin; bacteriophage; transposon; retrotransposon
+Southern blot; Northern blot; Western blot; polymerase chain reaction; CRISPR; proteome; heterozygous; homozygous
+hemizygous; epistasis; pleiotropy; polygenic; codominance; incomplete dominance; Punnett square; aneuploidy
+trisomy; monosomy; polyploidy; nondisjunction; translocation; Barr body; Hardy-Weinberg equilibrium; genetic drift
+founder effect; linkage disequilibrium; crossing over; frameshift mutation; missense mutation; nonsense mutation; point mutation; haplotype
+autosome; blastocyst; morphogen; organogenesis; embryogenesis; ectoderm; mesoderm; endoderm
+neural crest; pluripotent; totipotent; multipotent; homeobox; Drosophila melanogaster; Caenorhabditis elegans; Arabidopsis thaliana
+Escherichia coli; Saccharomyces cerevisiae; Krebs cycle; citric acid cycle; gluconeogenesis; glycogenesis; glycogenolysis; oxidative phosphorylation
+electron transport chain; chemiosmosis; ATP synthase; cytochrome; ubiquinone; apoenzyme; holoenzyme; allosteric
+Michaelis-Menten kinetics; Lineweaver-Burk plot; beta oxidation; transamination; urea cycle; Calvin cycle; photophosphorylation; thylakoid
+rubisco; carotenoid; xanthophyll; anthocyanin; photorespiration; oxaloacetate; isocitrate; acetyl coenzyme A
+alpha helix; beta sheet; disulfide bond; zwitterion; amphipathic; glycosylation; isoelectric point; Henderson-Hasselbalch equation
+Chargaff's rules; Watson-Crick base pairing; Hershey-Chase experiment; Meselson-Stahl experiment; Miller-Urey experiment; Cori cycle; Warburg effect; Bohr effect
+Hatch-Slack pathway; osmoregulation; thermoregulation; hematopoiesis; Schwann cell; oligodendrocyte; microglia; action potential
+depolarization; hyperpolarization; sodium-potassium pump; sarcomere; myofibril; sarcoplasmic reticulum; peristalsis; nephron
+glomerulus; loop of Henle; Bowman's capsule; antidiuretic hormone; paracrine; autocrine; baroreceptor; chemoreceptor
+proprioception; nociceptor; mechanoreceptor; photoreceptor; rhodopsin; Sertoli cell; Leydig cell; immunoglobulin
+major histocompatibility complex; trophic level; mutualism; commensalism; parasitism; endosymbiosis; keystone species; allopatric speciation
+sympatric speciation; adaptive radiation; phylogeny; cladistics; monophyletic; paraphyletic; polyphyletic; homology
+vestigial; biogeochemical; nitrogen fixation; detritivore; chemoautotroph; photoautotroph; Lamarckism; Linnaean taxonomy
+binomial nomenclature; Batesian mimicry; Müllerian mimicry; Haldane's rule; Wallace Line; Lepidoptera; Hymenoptera; mycorrhiza
+gibberellin; cytokinin; abscisic acid; phototropism; gravitropism; Casparian strip; haploinsufficiency; semelparity
+iteroparity; Mendel's laws; Fick's law
+common:
+cell cells protein proteins gene genes genetic species enzyme enzymes membrane organism
+organisms evolution evolutionary mutation mutations chromosome chromosomes nucleus population populations ecosystem genome
+bacteria molecules metabolism metabolic receptor receptors tissue energy predator habitat inheritance offspring
+traits selection reproduction embryo hormone hormones oxygen glucose lipid lipids acid nucleic

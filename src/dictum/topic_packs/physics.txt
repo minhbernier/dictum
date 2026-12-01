@@ -1,0 +1,96 @@
+name: physics
+terms:
+# existing
+Hamiltonian; Lagrangian; Schrödinger equation; eigenstate; wavefunction; superposition
+decoherence; fermion; boson; quark; hadron; lepton; photon; phonon; neutrino; entropy; enthalpy
+adiabatic; isothermal; isobaric; isochoric; centripetal; torque; angular momentum; kinematics
+Coulomb's law; Faraday's law; Maxwell's equations; Lorentz force; Planck's constant; Boltzmann
+Heisenberg; permittivity; permeability; capacitance; inductance; impedance; reactance
+relativistic; spacetime; geodesic; Doppler effect; diffraction; refraction; interference
+polarization; birefringence; thermodynamics; electromagnetism; magnetostatics; electrostatics
+Kirchhoff's law; resistivity; conductivity; solenoid; dielectric; photoelectric; blackbody
+Bose-Einstein; Fermi-Dirac; Pauli exclusion principle; de Broglie; half-life; nucleon
+hadronic; viscosity; Bernoulli's principle; buoyancy; oscillator; harmonic; damping; resonance
+# classical mechanics
+Galilean transformation; moment of inertia; angular velocity; centrifugal; Coriolis force; precession
+gyroscope; D'Alembert's principle; Hamilton's principle; Hamilton-Jacobi equation
+Poisson bracket; canonical transformation; generalized coordinates; Noether's theorem; Kepler's laws
+perihelion; aphelion; eccentricity
+simple harmonic motion; Foucault pendulum; normal modes; coupled oscillators
+ballistic; rotational inertia; parallel axis theorem; elastic collision; inelastic collision
+Young's modulus; shear modulus; bulk modulus; Poisson's ratio; Reynolds number; laminar flow; turbulence
+Navier-Stokes; Bernoulli equation; Archimedes' principle; Pascal's principle; hydrostatic
+incompressible; hydrodynamics; aerodynamics; supersonic
+# electricity and magnetism
+Gauss's law; Ampère's law; Biot-Savart law; Lenz's law; Poynting vector; Poynting theorem
+electromotive force; electromagnetic induction; displacement current; magnetic flux
+diamagnetism; paramagnetism; ferromagnetism; ferrimagnetism; antiferromagnetism; hysteresis; magnetization
+Curie temperature; Curie's law; Hall effect; Meissner effect; superconductor; superconductivity; Josephson junction
+Cooper pair; piezoelectric; electrolyte
+Thévenin's theorem
+eddy currents; skin effect; Larmor radius; cyclotron; synchrotron
+electrodynamics; magnetohydrodynamics; gyromagnetic ratio; magnetic moment
+# optics
+Snell's law; Fermat's principle; Huygens principle; Fresnel equations; Fraunhofer diffraction
+Brewster's angle; Malus's law; Rayleigh scattering; Compton scattering
+chromatic aberration; spherical aberration; astigmatism; Rayleigh criterion
+Michelson interferometer; Fabry-Pérot; Young's double slit; Bragg's law
+holography; monochromatic; collimated; evanescent wave; total internal reflection
+birefringent; dichroism; optical activity; quarter-wave plate; photonic crystal; waveguide
+Cherenkov radiation
+# thermodynamics and statistical mechanics
+isentropic; Carnot cycle
+Clausius; Kelvin-Planck; Clausius-Clapeyron; Maxwell relations; Helmholtz free energy
+chemical potential; latent heat; specific heat; calorimetry; thermal conductivity; thermal equilibrium
+Joule-Thomson effect; Stefan-Boltzmann law; Planck's law; Rayleigh-Jeans law
+ultraviolet catastrophe; equipartition theorem; Maxwell-Boltzmann distribution; Boltzmann factor; partition function
+canonical ensemble; microcanonical; grand canonical; ergodic; ergodic hypothesis; Liouville's theorem
+Brownian motion; fluctuation-dissipation; Fick's law; Fourier's law
+Curie-Weiss law; phase transition; renormalization
+van der Waals; virial expansion
+# quantum mechanics
+Schrödinger's cat; Heisenberg uncertainty principle; Hilbert space; Hermitian operator; commutator; bra-ket notation
+eigenfunction; expectation value; Born rule; Copenhagen interpretation; many-worlds interpretation; Bohr model
+Stern-Gerlach experiment; Zeeman effect; Rydberg constant; Balmer series
+Dirac equation; Klein-Gordon equation; spinor; helicity
+Clebsch-Gordan coefficients; Wigner-Eckart theorem
+Born-Oppenheimer approximation; perturbation theory; variational principle; Fermi's golden rule
+quantum tunneling; Bloch's theorem
+Fermi energy; Fermi surface; Fermi level; Bose-Einstein condensate; Bose-Einstein statistics; Fermi-Dirac statistics
+Bell's theorem; Einstein-Podolsky-Rosen
+Aharonov-Bohm effect; quantum Hall effect
+Feynman diagram; creation operator; annihilation operator
+density matrix; von Neumann entropy
+# relativity
+Lorentz transformation; Lorentz factor; Minkowski spacetime
+Minkowski metric; Michelson-Morley experiment
+Einstein field equations; Schwarzschild metric; Schwarzschild radius; Kerr metric; Reissner-Nordström; event horizon
+Hawking radiation; gravitational lensing; gravitational redshift; gravitational waves; frame dragging
+equivalence principle; Riemann tensor; Ricci tensor; Christoffel symbols; stress-energy tensor
+Friedmann equations; Friedmann-Lemaître-Robertson-Walker; cosmological constant
+Tolman-Oppenheimer-Volkoff
+# particle and nuclear
+Higgs boson
+quantum chromodynamics; quantum electrodynamics
+charm quark
+Cabibbo-Kobayashi-Maskawa; Kobayashi-Maskawa; neutrino oscillation
+positron emission; electron capture
+Chandrasekhar limit
+# astrophysics
+Hubble tension; cosmic microwave background; nucleosynthesis
+baryon acoustic oscillations
+Hertzsprung-Russell diagram; Eddington limit; Jeans mass; Roche limit
+Tully-Fisher relation
+Cepheid variable; syzygy
+
+
+
+# more
+Hartree-Fock; Slater determinant; Brillouin zone; Lamb shift; Casimir effect; Landau levels; Berry phase; Hund's rules
+Debye length; Alfvén wave; Fresnel lens; Mie scattering; Raman scattering; Lissajous; Magnus effect
+Venturi effect; Coandă effect; Hohmann transfer; Lagrange points; Euler angles; Lense-Thirring effect; Penrose diagram
+Thomas precession; Sagnac effect; Majorana; Yukawa; bremsstrahlung; Gell-Mann; Compton wavelength; nutation; Wien's law
+
+
+common:
+velocity acceleration force momentum energy joule joules newton newtons kinetic potential mass charge voltage current resistance wavelength frequency amplitude field particle quantum gravity friction vector physics orbit electron nucleus atomic

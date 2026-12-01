@@ -1,0 +1,71 @@
+name: pharmacology
+terms:
+# cardiovascular
+atorvastatin; rosuvastatin; simvastatin; ezetimibe; fenofibrate; evolocumab; inclisiran; bempedoic acid
+amlodipine; nifedipine; diltiazem; verapamil; lisinopril; ramipril
+losartan; valsartan; olmesartan; irbesartan; telmisartan; sacubitril
+metoprolol; atenolol; carvedilol; propranolol; nebivolol
+hydrochlorothiazide; chlorthalidone; furosemide; torsemide; spironolactone; eplerenone; finerenone
+tamsulosin; nitroglycerin
+amiodarone; warfarin; apixaban; rivaroxaban; dabigatran; clopidogrel; ticagrelor; enoxaparin
+# diabetes and GLP-1 agonists
+metformin; glipizide; glimepiride; pioglitazone; sitagliptin; linagliptin
+empagliflozin; dapagliflozin; canagliflozin; acarbose
+semaglutide; tirzepatide; liraglutide; dulaglutide; exenatide; retatrutide; cagrilintide; orforglipron
+insulin glargine; insulin degludec; insulin lispro; insulin aspart; insulin detemir
+Ozempic; Wegovy; Rybelsus; Mounjaro; Zepbound
+# antibiotics, antivirals, antifungals, antiparasitics
+amoxicillin; clavulanate; azithromycin; clarithromycin; ciprofloxacin; levofloxacin; moxifloxacin; doxycycline
+cephalexin; ceftriaxone; clindamycin; metronidazole; nitrofurantoin; vancomycin; linezolid; trimethoprim; sulfamethoxazole
+gentamicin; meropenem; rifampin; isoniazid; fluconazole
+acyclovir; valacyclovir; oseltamivir; nirmatrelvir
+# psychiatric and neurological
+sertraline; escitalopram; citalopram; fluoxetine; paroxetine; venlafaxine; duloxetine; bupropion; mirtazapine; trazodone
+amitriptyline; buspirone; lamotrigine; valproate; carbamazepine; topiramate; levetiracetam
+quetiapine; olanzapine; risperidone; aripiprazole; clozapine; haloperidol
+alprazolam; clonazepam; lorazepam; diazepam; zolpidem; hydroxyzine
+methylphenidate; amphetamine; dextroamphetamine; lisdexamfetamine; atomoxetine
+naltrexone; buprenorphine; methadone; varenicline; psilocybin
+selegiline; levodopa; pregabalin; gabapentin; phenibut
+Adderall; Vyvanse
+# analgesics, anti-inflammatories, muscle relaxants
+naproxen; diclofenac; meloxicam; celecoxib; tramadol; oxycodone; hydrocodone; tapentadol; fentanyl
+cyclobenzaprine; tizanidine; sumatriptan; allopurinol
+# gastrointestinal, respiratory, allergy, other common drugs
+omeprazole; pantoprazole; esomeprazole; ondansetron; montelukast; albuterol; salbutamol
+prednisone; prednisolone; dexamethasone; hydrocortisone
+levothyroxine; liothyronine; alendronate; tadalafil; sildenafil; latanoprost
+tretinoin; isotretinoin; adalimumab; methotrexate; tacrolimus; cyclosporine; rapamycin
+# hormones, anabolic steroids, SARMs, ancillaries
+testosterone cypionate; testosterone enanthate; testosterone propionate; estradiol; progesterone; pregnenolone; cortisol; dihydrotestosterone; oxytocin
+nandrolone; trenbolone; boldenone; drostanolone; oxandrolone; stanozolol; Anavar
+enobosarm; ostarine; ligandrol; cardarine; testolone
+tamoxifen; clomiphene; enclomiphene; raloxifene; anastrozole; letrozole; exemestane; ormeloxifene
+cabergoline; bromocriptine; finasteride; dutasteride; gonadorelin; chorionic gonadotropin; clenbuterol; ephedrine
+somatropin; erythropoietin
+# research peptides
+ipamorelin; sermorelin; tesamorelin; tesofensine; teriparatide; abaloparatide; melanotan; bremelanotide
+thymosin; epitalon; follistatin; dihexa
+# nootropics
+piracetam; aniracetam; oxiracetam; pramiracetam; phenylpiracetam; noopept; modafinil; armodafinil
+sulbutiamine; huperzine; citicoline; phosphatidylserine
+# supplement compounds
+ashwagandha; rhodiola; bacopa monnieri; berberine; curcumin; resveratrol; quercetin; spermidine
+nicotinamide riboside; nicotinamide mononucleotide; pyrroloquinoline quinone; ubiquinol; ubiquinone; glutathione; carnosine; glucosamine; chondroitin
+cholecalciferol; ergocalciferol; cyanocobalamin; methylcobalamin; methylfolate
+magnesium glycinate; magnesium threonate; fadogia agrestis; tongkat ali; alpha-lipoic acid
+# pharmacokinetics and pharmacodynamics
+pharmacokinetics; pharmacodynamics; bioavailability; bioequivalence; pharmacogenomics; pharmacovigilance; prodrug
+agonist; antagonist; partial agonist; inverse agonist; allosteric modulator; potentiation; synergism; tachyphylaxis; desensitization
+volume of distribution; first-pass metabolism; enterohepatic recirculation; glucuronidation; therapeutic index; therapeutic window; dose-response; receptor occupancy
+upregulation; downregulation; contraindication; polypharmacy; hepatotoxicity; nephrotoxicity
+sublingual; transdermal; intramuscular; subcutaneous; intranasal; lipophilic; hydrophilic; reuptake inhibitor
+# receptors, enzymes, transmitters, drug classes
+P-glycoprotein; monoamine oxidase; acetylcholinesterase; cyclooxygenase; phosphodiesterase
+aromatase; HMG-CoA reductase; angiotensin-converting enzyme; beta blocker
+proton pump inhibitor; benzodiazepine; antipsychotic
+muscarinic; nicotinic; adrenergic; dopaminergic; serotonergic; cholinergic; cannabinoid; androgen receptor; estrogen receptor
+glucocorticoid; norepinephrine; acetylcholine; serotonin; growth hormone secretagogue; insulin-like growth factor
+gonadotropin-releasing hormone; sex hormone-binding globulin; hematocrit; aromatization; anabolic-androgenic
+common:
+dose doses dosage dosing receptor receptors placebo tablet tablets capsule capsules drug drugs medication medications prescription prescribed pharmacy patient patients clinical trial trials therapy treatment inhibitor plasma serum absorption metabolism metabolite liver kidney oral injection injections daily weekly milligram milligrams micrograms cycle titrate dissolve

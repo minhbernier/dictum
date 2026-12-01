@@ -1,0 +1,29 @@
+# Finance and accounting subject pack. See FORMAT.md.
+name: finance and accounting
+terms:
+amortization; amortisation; amortizing; negative amortization; depreciation; EBITDA; EBITDAR; goodwill impairment; accrual accounting; accruals
+deferred revenue; deferred tax; write-down; double-entry bookkeeping; chart of accounts; general ledger; trial balance; contra account; reconciliation; intercompany
+noncontrolling interest; equity method; purchase price allocation; earn-out; divestiture; recapitalization; leveraged buyout; management buyout; mezzanine financing; due diligence
+Black-Scholes; Black-Scholes-Merton; Modigliani-Miller; Sharpe ratio; Sortino ratio; Treynor ratio; Calmar ratio; Jensen's alpha; Fama-French; Markowitz
+efficient frontier; capital asset pricing; Gordon growth model; DuPont analysis; DuPont identity; Altman Z-score; Piotroski F-score; Kelly criterion; Tobin's Q
+Monte Carlo simulation; Cox-Ross-Rubinstein; Cox-Ingersoll-Ross; Vasicek model; Hull-White; Heath-Jarrow-Morton; Black-Derman-Toy; Heston model; Ornstein-Uhlenbeck
+Brownian motion; Itô's lemma; martingale; Girsanov; Wiener process; Bachelier; Garman-Kohlhagen; Mandelbrot; Merton model; Mundell-Fleming
+heteroskedasticity; cointegration; autocorrelation; kurtosis; leptokurtic; skewness; idiosyncratic risk; implied volatility; volatility smile; tracking error
+swaption; straddle; strangle; butterfly spread; iron condor; calendar spread; backwardation; contango; convexity; Macaulay duration
+immunization; collateralized debt obligation; credit default swap; securitization; securitized; tranche; subprime; perpetuity; debenture; indenture
+sinking fund; callable; puttable; zero-coupon; Eurobond; Brady bond; hypothecation; rehypothecation; counterparty; notional
+mark-to-market; marked-to-market; nostro; vostro; factoring; forfaiting; arbitrage; arbitrageur; fungible; deleveraging
+solvency; insolvency; illiquid; liquidity; escrow; underwriting; underwriter; bookrunner; greenshoe; overallotment
+prospectus; dilution; convertible; poison pill; white knight; golden parachute; greenmail; tender offer; treasury shares; vesting
+clawback; front-running; spoofing; wash sale; pump and dump; Ponzi scheme; insider trading; Regulation Fair Disclosure; Sarbanes-Oxley; Dodd-Frank
+Glass-Steagall; Gramm-Leach-Bliley; Volcker rule; Basel III; Basel Accords; Bretton Woods; Fannie Mae; Freddie Mac; Ginnie Mae; Sallie Mae
+EURIBOR; NASDAQ; Eurodollar; petrodollar; carry trade; interbank; correspondent banking
+quantitative easing; quantitative tightening; stagflation; disinflation; hyperinflation; Keynesian; monetarism; Laffer curve; Pareto optimal; Minsky moment
+bancassurance; actuarial; actuary; reinsurance; annuitization; carried interest; hurdle rate; high-water mark; Bollinger Bands; Fibonacci retracement
+Ichimoku; Elliott wave; Dow theory; Wyckoff; Kondratiev wave; Heikin-Ashi; Donchian channel; Keltner channel; stochastic oscillator; relative strength index
+inventory turnover; days sales outstanding; acid-test ratio; quick ratio; debt-to-equity; price-to-earnings; price-to-book; PEG ratio; times interest earned; interest coverage
+cap table; term sheet; pro forma; ex-dividend; cum-dividend; short squeeze; dead cat bounce; stock buyback; paid-in capital; par value
+common:
+equity dividend dividends revenue revenues portfolio liabilities liability assets earnings investors investor investment investments capital securities
+expenses profit profits income debt creditors lender borrower shareholders shareholder stockholders accounting fiscal quarterly valuation derivatives futures
+commodities inflation bonds maturity principal collateral ledger audit auditors financial banking trading traders brokerage

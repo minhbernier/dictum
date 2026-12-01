@@ -668,6 +668,25 @@ change most:
   `learn_notice` (`"pill"`, `"notification"`, `"both"`, `"off"`), `rescue_names` (up to 4 words:
   fix a misheard name to a spelling visible in the window title, the field or on screen; off by
   default).
+- `[cleanup] topic_terms` (on by default): when the window you dictate into is about a technical
+  subject, the terms of that subject that sound like what you said are offered to the cleanup
+  model as possible mishearings, so "icon value" can come out as eigenvalue, "semi glue tide" as
+  semaglutide and "habeas corpse" as habeas corpus, even when the term itself isn't on screen.
+  19 subjects, about 5,300 terms: mathematics, statistics, physics, chemistry, biology, medicine,
+  pharmacology, exercise science, psychology and neuroscience, computer science, machine
+  learning, electrical and mechanical engineering, economics, finance and accounting, law,
+  astronomy, chess and music theory. A window about two of them gets both. The subject is read
+  from the field, the window title and the `read_screen` OCR, so a picture of a formula counts.
+  This hint itself carries only the subject's name and the matched terms. Each subject is a
+  plain text file in `src/dictum/topic_packs/` (format in `FORMAT.md` there); add a term or a
+  whole subject by editing one.
+- `[cleanup] learn_screen_terms` (on by default): Dictum also learns the words no list has. An
+  unknown word (a product, a library, a drug, a surname) that shows up in your windows on three
+  separate occasions is remembered, and from then on it is offered the same way whenever
+  something you say sounds like it. Only single words are kept, with a count, the time last
+  seen and the subjects they were seen under, in `~/.local/share/dictum/seen-terms.json` on this
+  Mac; delete the file to forget them. Messaging, meeting and mail apps, their sites in a browser
+  tab, and password fields are never read for this.
 - `[format]`: the seven spoken formatting rules, above.
 - `[injection] method`: `paste` (default), `live`, or `type`. `type` types the text on release
   instead of pasting it.

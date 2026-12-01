@@ -1,0 +1,97 @@
+name: chemistry
+terms:
+# existing
+stoichiometry; molarity; molality; enthalpy; entropy; exothermic; endothermic
+electronegativity; covalent; valence; orbital; isotope; isomer; enantiomer; diastereomer
+chirality; racemic; nucleophile; electrophile; alkane; alkene; alkyne; benzene; ester; ketone
+aldehyde; carboxylic acid; amine; amide; titration; catalyst; oxidation; reduction; redox
+anion; cation; Avogadro's number; Le Chatelier's principle; equilibrium; solute; solvent
+precipitate; hybridization; stereochemistry; polymer; monomer; hydrolysis; electrolysis
+electrolyte; ionization; spectroscopy; chromatography; distillation; crystallization
+aromatic; aliphatic; substituent; carbocation; carbanion; resonance structure; Lewis structure
+Brønsted acid; conjugate base; activation energy; Gibbs free energy; molar mass; reagent
+reactant; hydrocarbon; functional group; peptide; glucose; halogen; alkali; lanthanide
+# general
+allotrope; amphoteric; anhydrous; aqueous solution; aqua regia; hygroscopic; deliquescence; efflorescence
+hydrophilic; hydrophobic; amphipathic; colloid; emulsion; suspension; miscible; immiscible; supersaturated
+Dalton's law; Boyle's law; Charles's law; Gay-Lussac's law; Graham's law; Avogadro's law; ideal gas law
+# physical chemistry
+# organic: functional groups and concepts
+Markovnikov's rule; anti-Markovnikov; Zaitsev's rule; Hofmann elimination; Hammond postulate; Bredt's rule
+Baldwin's rules; Hückel's rule; Cahn-Ingold-Prelog; CIP priority rules; absolute configuration; meso compound
+enantiomeric excess; optical rotation; stereoisomer; conformer; Newman projection; Fischer projection
+# organic: named reactions
+Grignard reagent; Grignard reaction; Wittig reaction; Wittig reagent; Horner-Wadsworth-Emmons reaction
+Diels-Alder reaction; Friedel-Crafts alkylation; Friedel-Crafts acylation; aldol condensation; aldol addition
+Claisen condensation; Claisen rearrangement; Dieckmann condensation; Cannizzaro reaction; Michael addition
+Mannich reaction; Knoevenagel condensation; Robinson annulation; Baeyer-Villiger oxidation; Beckmann rearrangement
+Hofmann rearrangement; Curtius rearrangement; Schmidt reaction; Wolff rearrangement; Arndt-Eistert synthesis
+Cope rearrangement; Fries rearrangement; Pinacol rearrangement; Wagner-Meerwein rearrangement; Favorskii rearrangement
+Birch reduction; Clemmensen reduction; Wolff-Kishner reduction; Meerwein-Ponndorf-Verley reduction; Oppenauer oxidation
+Swern oxidation; Dess-Martin periodinane; Jones oxidation; Corey-Bakshi-Shibata reduction; Sharpless epoxidation
+Sharpless dihydroxylation; Jacobsen epoxidation; Corey-Chaykovsky reaction; Simmons-Smith reaction
+Suzuki coupling; Heck reaction; Sonogashira coupling; Stille coupling; Negishi coupling
+Buchwald-Hartwig amination; Ullmann reaction; Cadiot-Chodkiewicz coupling
+Williamson ether synthesis; Gabriel synthesis; Fischer esterification; Fischer indole synthesis
+Ziegler-Natta catalyst; Grubbs catalyst; olefin metathesis; Wilkinson's catalyst; Lindlar catalyst; Adams' catalyst
+# analytical
+mass spectrometry; nuclear magnetic resonance; infrared spectroscopy; ultraviolet-visible spectroscopy; Raman spectroscopy
+# inorganic
+# lab equipment and technique
+
+
+# general and physical
+Pauli exclusion principle
+Aufbau principle; metalloid; radioisotope
+Brønsted-Lowry acid; Brønsted-Lowry base
+Henderson-Hasselbalch equation
+Hess's law; Born-Haber cycle; fugacity; Debye-Hückel theory; colligative properties
+osmotic pressure; freezing point depression; boiling point elevation; van 't Hoff factor; Clausius-Clapeyron equation
+Arrhenius equation; transition state theory
+Michaelis-Menten kinetics; steady-state approximation; rate-determining step; autocatalysis
+Langmuir isotherm; physisorption; chemisorption; Nernst equation
+Faraday constant
+Pourbaix diagram; molecular orbital theory; valence bond theory; Hückel theory; crystal field theory; ligand field theory
+Jahn-Teller effect; Koopmans' theorem
+# organic concepts
+alkyl halide; epoxide; sulfoxide; sulfone; sulfonate; semicarbazone; hydrazone
+acid anhydride; lactone; lactam; enolate; anomer
+anomeric effect; glycoside; pyranose; furanose; mutarotation; epimer; heterocycle
+tetrahydrofuran; dimethylformamide; dimethyl sulfoxide; acetonitrile
+Haworth projection; sawhorse projection
+chair conformation; hyperconjugation; mesomeric effect; tautomerism
+keto-enol tautomerism; benzyne; Walden inversion; nucleofuge; electrofuge
+electrophilic aromatic substitution; nucleophilic acyl substitution
+# more named reactions
+Hell-Volhard-Zelinsky reaction; Gattermann-Koch reaction; Balz-Schiemann reaction; Schotten-Baumann reaction
+Kolbe-Schmitt reaction; Reformatsky reaction; Barbier reaction; Mitsunobu reaction; Vilsmeier-Haack reaction
+Baylis-Hillman reaction; Huisgen cycloaddition
+Nazarov cyclization; Pauson-Khand reaction; Wohl-Ziegler bromination; Barton-McCombie deoxygenation; Chugaev elimination
+Pictet-Spengler reaction; Bischler-Napieralski reaction; Paal-Knorr synthesis; Sandmeyer reaction; Rosenmund reduction
+Hofmann-Löffler reaction; Eschweiler-Clarke reaction; Leuckart reaction; Bucherer reaction; Chichibabin reaction
+# analytical
+atomic absorption spectroscopy; X-ray crystallography; X-ray diffraction; fluorescence spectroscopy; chemical shift
+electrophoresis; capillary electrophoresis; elution
+potentiometry; voltammetry; polarography
+spectrophotometry; phenolphthalein; Karl Fischer titration
+complexometric titration; ion-selective electrode; molar absorptivity; Beer-Lambert law
+# inorganic
+coordination compound; coordination complex; chelation; denticity; polydentate; spinel
+perovskite; zeolite; ferrocene; metallocene; organometallic
+hard-soft acid-base theory
+spectrochemical series; lattice energy
+Madelung constant; Ellingham diagram; Hall-Héroult process
+superacid; lanthanide contraction
+hypochlorite
+# lab equipment and technique
+Büchner funnel; Büchner flask; separatory funnel
+Schlenk line; Schlenk flask; glovebox; reflux condenser; Liebig condenser; Dean-Stark apparatus
+Soxhlet extractor; rotary evaporator; fractional distillation; Vigreux column
+burette; desiccator; crucible
+cuvette; centrifugation; lyophilization; recrystallization
+trituration; liquid-liquid extraction; Kjeldahl; Thiele tube; polarimeter
+
+
+
+common:
+molecule molecules atom atoms bond bonds reaction reactions acid base mole moles ion ions compound solution electron electrons proton protons periodic element elements chemistry oxygen hydrogen carbon nitrogen sodium chloride flask beaker lab

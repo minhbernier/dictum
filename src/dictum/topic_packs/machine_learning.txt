@@ -1,0 +1,48 @@
+# Subject pack: machine learning (ML, deep learning, LLMs, model and framework names)
+name: machine learning
+terms:
+backpropagation; perceptron; multilayer perceptron; autoencoder; variational autoencoder; Boltzmann machine
+Hopfield network; convolutional; recurrent neural network; long short-term memory; gated recurrent unit; self-attention
+multi-head attention; positional encoding; encoder-decoder; sequence-to-sequence; generative adversarial network; diffusion model
+latent space; fastText; tokenization; byte-pair encoding; WordPiece
+SentencePiece; Adam optimizer; RMSprop; Adagrad; Adadelta; stochastic gradient descent
+Nesterov; hyperparameter; hyperparameters; regularization; dropout; batch normalization
+layer normalization; LayerNorm; RMSNorm; weight decay; early stopping; overfitting
+underfitting; softmax; leaky ReLU; SwiGLU; logits; cross-entropy
+Kullback-Leibler divergence; Jensen-Shannon divergence; Wasserstein; Bayesian; Bayes' theorem; Markov chain
+Markov decision process; Monte Carlo; Gaussian process; Gaussian mixture; Dirichlet; Naive Bayes
+support vector machine; kernel trick; random forest; gradient boosting; AdaBoost; bootstrap aggregating
+k-means; k-nearest neighbors; DBSCAN; hierarchical clustering; principal component analysis; singular value decomposition
+eigenvector; dimensionality reduction; manifold learning; Isolation Forest; anomaly detection; collaborative filtering
+matrix factorization; Word Mover's Distance; heteroscedasticity; multicollinearity; bias-variance tradeoff; confusion matrix
+precision-recall; cross-validation; hyperparameter tuning; grid search; Optuna; Bayesian optimization
+neural architecture search; AutoML; feature engineering; one-hot encoding; data augmentation; synthetic data
+label smoothing; curriculum learning; reinforcement learning; Q-learning; policy gradient; actor-critic
+Proximal Policy Optimization; Deep Q-Network; temporal difference; Bellman equation; reward model; reward hacking
+direct preference optimization; constitutional AI; supervised fine-tuning; instruction tuning; fine-tuning; low-rank adaptation
+parameter-efficient; prefix tuning; prompt tuning; knowledge distillation; quantization; mixture of experts
+state space model; FlashAttention; KV cache; speculative decoding; beam search; nucleus sampling
+top-k sampling; logprobs; hallucination; sycophancy; jailbreak; interpretability
+mechanistic interpretability; superposition; polysemantic; scaling laws; Chinchilla; emergent abilities
+in-context learning; few-shot; zero-shot; chain-of-thought; self-consistency; tree of thoughts
+retrieval-augmented generation; vector database; cosine similarity; reranker; chunking; semantic search
+vision transformer; contrastive learning; self-supervised; semi-supervised
+unsupervised; transfer learning; meta-learning; federated learning; object detection; semantic segmentation
+VGGNet; AlexNet; EfficientNet; MobileNet; Mask R-CNN; Stable Diffusion
+RoBERTa; DistilBERT; InstructGPT; Mistral; Mixtral; DeepSeek
+Alpaca; Vicuna; AlphaGo; AlphaZero; AlphaFold; MuZero
+Anthropic; OpenAI; DeepMind; Hugging Face; PyTorch; TensorFlow
+scikit-learn; XGBoost; LightGBM; CatBoost; Theano; llama.cpp
+Ollama; LangChain; LlamaIndex; Pinecone; Weaviate; Qdrant
+Milvus; pgvector; MLflow; Weights & Biases; TensorBoard; Kubeflow
+DeepSpeed; TensorRT; tensor core; mixed precision; Megatron
+Gensim; OpenCV; torchvision; Ilya Sutskever; Geoffrey Hinton; Yann LeCun
+Yoshua Bengio; Andrej Karpathy; Vaswani; Hochreiter; Schmidhuber; Rosenblatt
+Minsky; Solomonoff; Goodfellow; Turing test; Dartmouth workshop; Chinese room
+artificial general intelligence; superintelligence; neuro-symbolic; Elman network; echo state network; capsule network
+Kolmogorov-Arnold network; neuromorphic; spiking neural network; Hebbian
+common:
+gradient epoch neural inference training dataset classifier regression overfit
+weights activation tensor prompt finetune supervised accuracy validation predict
+prediction feature features encoder decoder convolution parameters optimizer backward
+forward sampling generative reinforcement clustering annotation benchmark checkpoint

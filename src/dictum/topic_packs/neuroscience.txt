@@ -1,0 +1,28 @@
+name: psychology and neuroscience
+terms:
+hippocampus; amygdala; hypothalamus; thalamus; cerebellum; diencephalon; medulla oblongata; mesencephalon
+caudate nucleus; putamen; globus pallidus; nucleus accumbens; substantia nigra; locus coeruleus; raphe nuclei; ventral tegmental area
+basal ganglia; corpus callosum; cingulate cortex; insular cortex; orbitofrontal cortex; prefrontal cortex; somatosensory cortex; fusiform gyrus
+Broca's area; Wernicke's area; mammillary bodies; olfactory bulb; superior colliculus; inferior colliculus; periaqueductal gray; limbic system
+neocortex; cerebrospinal fluid; hippocampal formation; dentate gyrus; entorhinal cortex; parahippocampal gyrus; occipital lobe; parietal lobe
+temporal lobe; acetylcholine; norepinephrine; glutamate; endorphins; oxytocin; epinephrine; gamma-aminobutyric acid
+endocannabinoid; neuropeptide; neurotrophin; brain-derived neurotrophic factor; monoamine oxidase; cortisol; vasopressin; anandamide
+astrocyte; oligodendrocyte; microglia; Schwann cell; dendritic spine; axon hillock; nodes of Ranvier; myelination
+synaptogenesis; neurogenesis; neuroplasticity; long-term potentiation; long-term depression; synaptic pruning; excitotoxicity; neurotransmitter
+neuromodulator; metabotropic; ionotropic; interneuron; electroencephalography; magnetoencephalography; electromyography; diffusion tensor imaging
+optogenetics; neuroimaging; positron emission tomography; transcranial magnetic stimulation; polysomnography; Alzheimer's disease; Parkinson's disease; Huntington's disease
+Creutzfeldt-Jakob disease; Klüver-Bucy syndrome; Korsakoff syndrome; Tourette syndrome; narcolepsy; hydrocephalus; aphasia; agnosia
+ataxia; anhedonia; akinesia; bradykinesia; dyskinesia; dyslexia; dyspraxia; dysarthria
+prosopagnosia; anosognosia; hemispatial neglect; anterograde amnesia; retrograde amnesia; Capgras delusion; apraxia; alexithymia
+synesthesia; bipolar disorder; borderline personality disorder; obsessive-compulsive disorder; post-traumatic stress disorder; dissociative identity disorder; trichotillomania; kleptomania
+catatonia; Dunning-Kruger effect; Zeigarnik effect; Barnum effect; Forer effect; Pygmalion effect; Von Restorff effect; Baader-Meinhof phenomenon
+Stroop effect; Mandela effect; Streisand effect; Hawthorne effect; placebo effect; nocebo effect; bystander effect; halo effect
+Semmelweis reflex; Weber-Fechner law; Yerkes-Dodson law; Peltzman effect; Ben Franklin effect; confirmation bias; availability heuristic; anchoring bias
+hindsight bias; fundamental attribution error; cognitive dissonance; sunk cost fallacy; gambler's fallacy; self-serving bias; negativity bias; metacognition
+proprioception; interoception; neuropsychology; psychopharmacology; psychoanalysis; psychophysics; Pavlovian conditioning; operant conditioning
+classical conditioning; Kahneman; Tversky; Rorschach test; Myers-Briggs; Milgram experiment; Stanford prison experiment; Asch conformity
+Bobo doll experiment; Harlow's monkeys; Ebbinghaus forgetting curve; phrenology; behaviorism; Gestalt psychology; psychodynamic; cognitive behavioral therapy
+dialectical behavior therapy; electroconvulsive therapy; neurodegeneration; neuropathology; neuropathy; neurofibrillary tangle; amyloid plaque; Lewy bodies
+demyelination; leukodystrophy; encephalitis; meningitis
+common:
+neurons neuron cortex brain brains behavior cognitive psychology neuroscience synapse synapses neural memory emotion emotions therapy disorder disorders mental perception consciousness lobe lobes receptor receptors hormone hormones sensory motor cognition psychological clinical patients symptoms diagnosis anxiety depression subjects experiment cerebral nervous stimulus stimuli

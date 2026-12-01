@@ -262,9 +262,7 @@ def hints(found, dictated: str, styles: dict[str, str], rule: AppRule) -> str:
         elif found is not None:
             parts.append(focus.app_style(found.app, found.title, styles))
     if found is not None:
-        words = focus.sound_alikes(dictated, found.screen_words)
-        if words:
-            parts.append("Words on screen: " + ", ".join(words))
+        parts += focus.word_hints(found, dictated)
     if rule.level == "light":
         parts.append(LIGHT_HINT)
     return " ".join(p for p in parts if p)

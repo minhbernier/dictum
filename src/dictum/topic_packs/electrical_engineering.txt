@@ -1,0 +1,47 @@
+# electrical engineering subject pack
+name: electrical engineering
+terms:
+Thévenin equivalent; Norton equivalent; Kirchhoff's voltage law; Kirchhoff's current law; Nyquist frequency; Nyquist plot
+Nyquist criterion; Bode plot; Laplace transform; Fourier transform; Z-transform; Hilbert transform
+Park transform; Clarke transform; Butterworth filter; Chebyshev filter; Bessel filter; Sallen-Key filter
+elliptic filter; Wheatstone bridge; Schmitt trigger; Darlington pair; Zener diode; Schottky diode
+Shockley diode; varactor; thyristor; MOSFET; BiCMOS; LTspice
+Simulink; MATLAB; LabVIEW; Arduino; Verilog; SystemVerilog
+EEPROM; microcontroller; microprocessor; operational amplifier; transconductance; transimpedance
+optocoupler; photodiode; phototransistor; varistor; thermistor; potentiometer
+rheostat; autotransformer; magnetron; klystron; thyratron; triode
+pentode; tetrode; Miller effect; Miller capacitance; Early effect; Hall effect
+Seebeck effect; Peltier effect; piezoelectric; ferroelectric; ferrite; ferromagnetic
+hysteresis; eddy currents; skin effect; Smith chart; waveguide; stripline
+microstrip; coaxial cable; Colpitts oscillator; Hartley oscillator; Wien bridge; Clapp oscillator
+Pierce oscillator; astable multivibrator; monostable; bistable; flip-flop; multiplexer
+demultiplexer; Karnaugh map; Boolean algebra; De Morgan's laws; Quine–McCluskey; Gray code
+Hamming code; Hamming distance; Manchester encoding; analog-to-digital converter; sigma-delta modulator; quantization
+aliasing; oversampling; decimation; convolution; deconvolution; impulse response
+transfer function; Routh–Hurwitz criterion; root locus; Lyapunov stability; Ziegler–Nichols; Kalman filter
+Luenberger observer; state-space; controllability; observability; feedforward; Smith predictor
+phase margin; gain margin; lead compensator; lag compensator; anti-windup; field-oriented control
+space vector modulation; pulse-width modulation; buck converter; boost converter; buck-boost converter; flyback converter
+Ćuk converter; SEPIC converter; synchronous rectifier; cycloconverter; commutation; commutator
+brushless motor; synchronous motor; induction motor; asynchronous motor; squirrel-cage; stator
+armature; alternator; magnetomotive force; electromotive force; reluctance; permeance
+Tesla coil; Faraday cage; Ampère's law; Biot–Savart law; Lenz's law; Poisson's equation
+Laplace's equation; power factor; kilovolt-ampere; phasor; per-unit system; three-phase
+delta-wye; symmetrical components; busbar; switchgear; recloser; Buchholz relay
+Ferranti effect; Petersen coil; total harmonic distortion; Heaviside; picofarad; microfarad
+epitaxial; epitaxy; photolithography; photoresist; dopant; bandgap
+heterojunction; Fermi level; Shockley equation; Shockley–Queisser limit; avalanche breakdown; Zener breakdown
+depletion region; silicon carbide; gallium nitride; gallium arsenide; germanium; indium phosphide
+latch-up; electromigration; Gummel–Poon model; Ebers–Moll model; FinFET; subthreshold
+oscilloscope; multimeter; spectrum analyzer; megohmmeter; galvanometer; ammeter
+voltmeter; wattmeter; picoammeter; Rogowski coil; Kelvin connection; ground loop
+electromagnetic interference; electrostatic discharge; snubber; flyback diode; freewheeling diode; bootstrapping
+Cockcroft–Walton generator; Marx generator; heterodyne; superheterodyne; demodulation; Costas loop
+phase-locked loop; voltage-controlled oscillator; Parseval's theorem; Shannon–Hartley theorem; Nyquist–Shannon theorem; Gibbs phenomenon
+Wiener filter; Hamming window; Hann window; Blackman window; Kaiser window; Goertzel algorithm
+Cooley–Tukey algorithm; periodogram; spectrogram; wavelet; Dirac delta; Kronecker delta
+sinc function; Bessel function; tunnel diode; Josephson junction; superconductor; memristor
+supercapacitor; piezoresistive; magnetostriction; thermocouple; pyrometer; strain gauge
+Maxwell bridge; Schering bridge; Hay bridge; Kelvin bridge
+common:
+voltage circuit circuits resistor resistors capacitor capacitors inductor inductors amplifier amplifiers signal signals transistor transistors diode diodes ohms amps watts waveform oscillator resistance current battery ground input output gain bandwidth filter logic digital analog semiconductor switch supply power motor transformer feedback sensor frequency phase capacitance inductance rectifier inverter relay

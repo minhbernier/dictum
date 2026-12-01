@@ -1,0 +1,96 @@
+name: mathematics
+terms:
+# existing
+eigenvalue; eigenvector; eigenspace; eigenbasis; determinant; transpose; invertible; diagonalizable
+orthogonal; orthonormal; nullspace; Gram-Schmidt; Jacobian; Hessian; Wronskian; Laplacian
+antiderivative; integrand; differentiable; L'Hôpital's rule; Riemann sum; Taylor series
+Maclaurin series; Fourier series; Fourier transform; Laplace transform; partial fractions
+asymptote; hyperbola; parabola; ellipse; logarithm; polynomial; quadratic; binomial; monomial
+cosine; secant; cosecant; cotangent; arctangent; arcsine; arccosine; hyperbolic sine; radian
+hypotenuse; Pythagorean; sinusoidal; summation; factorial; permutation; combinatorics; modulo
+congruence; quotient; cardinality; bijection; bijective; injective; surjective; isomorphism
+homomorphism; homeomorphism; diffeomorphism; manifold; tensor; topology; Hausdorff; Banach
+Hilbert space; Lebesgue; Cauchy; Cauchy-Schwarz; Euler's formula; Gaussian; Poisson; Bernoulli
+Stokes' theorem; Green's theorem; divergence theorem; monotonic; commutative; associative
+distributive; idempotent; convergent; divergent; conjugate; discriminant; inequality
+piecewise; concavity; inflection point; separable; homogeneous; Bayes' theorem; variance
+covariance; standard deviation; logarithmic; exponential; coefficient; denominator; numerator
+parametric; polar coordinates; cross product; dot product; scalar; centroid; curvature
+# linear algebra
+eigendecomposition; eigenfunction; characteristic polynomial; minimal polynomial; Cayley-Hamilton theorem
+Jordan normal form; Jordan block; singular value decomposition; Schur decomposition; Cholesky decomposition
+LU decomposition; QR decomposition; Gauss-Jordan elimination; Gaussian elimination; row echelon form
+reduced row echelon form; Cramer's rule; Householder reflection; Givens rotation; Moore-Penrose pseudoinverse
+Hermitian; skew-Hermitian; unitary matrix; orthogonal complement; orthogonal projection; linear functional
+isometry; idempotent matrix
+nilpotent; involutory; symmetric matrix; antisymmetric; positive definite; semidefinite; quadratic form
+bilinear form; sesquilinear; dual space; covector; cokernel; Vandermonde matrix; Toeplitz matrix
+Hankel matrix; circulant matrix; Hadamard product; Kronecker product; tensor product; Frobenius norm
+spectral theorem; spectral radius; Perron-Frobenius theorem; rank-nullity theorem; Sylvester's law of inertia
+Gram matrix; Cauchy-Binet formula; Sherman-Morrison formula; Hessenberg matrix; Krylov subspace
+# differential equations
+differential equation; ordinary differential equation; partial differential equation; integrating factor
+Riccati equation; Clairaut's equation; Euler-Cauchy equation; Bessel function
+Legendre polynomial; Hermite polynomial; Laguerre polynomial; Chebyshev polynomial; Sturm-Liouville
+variation of parameters; undetermined coefficients; Frobenius method; power series solution
+Picard-Lindelöf theorem; Lipschitz; Dirac delta
+bifurcation; Lyapunov; Lyapunov function; Poincaré map; Hamilton-Jacobi
+Laplace's equation; Poisson's equation; d'Alembert's formula; Helmholtz equation
+Green's function; separation of variables; eigenfunction expansion
+# multivariable and vector calculus
+directional derivative; partial derivative
+Lagrange multiplier; Lagrange multipliers; saddle point
+Clairaut's theorem; Fubini's theorem; Leibniz integral rule
+conservative field; solenoidal; irrotational; parametrization; Cartesian; cylindrical coordinates
+spherical coordinates; Jacobian determinant; change of variables; Kelvin-Stokes theorem; Gauss's theorem
+exterior derivative; differential form; wedge product; Hodge star; pushforward; pullback; tangent space
+Frenet-Serret; osculating circle; binormal; Gaussian curvature
+# real analysis
+supremum; infimum; epsilon-delta; Bolzano-Weierstrass; Heine-Borel
+uniform convergence; pointwise convergence; Arzelà-Ascoli theorem; Weierstrass
+Cauchy sequence; Archimedean property; intermediate value theorem; mean value theorem
+Taylor's theorem; Riemann integral; Riemann-Stieltjes
+Lebesgue integral
+dominated convergence theorem; monotone convergence theorem
+Cauchy-Schwarz inequality; triangle inequality
+Banach space; Banach fixed-point theorem; Hahn-Banach theorem
+metric space; topological space; homotopy
+conditionally convergent; absolutely convergent
+# complex analysis
+holomorphic; analytic function; meromorphic; entire function; Cauchy-Riemann equations; contour integral
+residue theorem; Laurent series; essential singularity; removable singularity; branch cut
+Riemann surface; Riemann zeta function; analytic continuation; Möbius transformation; conformal mapping
+Morera's theorem; Rouché's theorem; Schwarz lemma; Picard's theorem; Casorati-Weierstrass
+Cauchy integral formula; maximum modulus principle; argument principle; winding number; de Moivre's theorem
+Riemann mapping theorem; Gamma function; Weierstrass factorization; Mittag-Leffler; harmonic function
+# discrete math and combinatorics
+inclusion-exclusion; Fibonacci
+binomial coefficient
+Dijkstra's algorithm
+well-ordering principle; Zermelo-Fraenkel; axiom of choice
+incompleteness theorem
+# number theory
+prime factorization; fundamental theorem of arithmetic; Euclidean algorithm; Bézout's identity; coprime
+Fermat's little theorem; Fermat's last theorem; Euler's totient function; Euler's theorem; Wilson's theorem
+Chinese remainder theorem; quadratic residue; Legendre symbol; Jacobi symbol; quadratic reciprocity
+Diophantine equation; Mersenne prime
+Riemann hypothesis; prime number theorem
+Pythagorean triple
+continued fraction; Gaussian integer
+# abstract algebra
+commutative ring; integral domain; principal ideal domain; Euclidean domain; unique factorization domain
+Noetherian; field extension
+Galois theory; Galois group; Galois field; splitting field
+functor
+# numerical methods
+Runge-Kutta; Crank-Nicolson
+Gaussian quadrature
+spline
+# probability, geometry and misc
+Poincaré conjecture
+# more
+Fatou's lemma; Radon-Nikodym; Sylow theorems; Hensel's lemma; Sobolev space; Zorn's lemma
+
+
+common:
+theorem lemma proof corollary integral derivative matrix matrices vector equation calculus algebra geometry trigonometry sin cos tan lim sqrt dx dy infinity fraction exponent formula converges diverges differential slope tangent differentiate differentiation integrate integration partial prove solve function

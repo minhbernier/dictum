@@ -1,0 +1,43 @@
+# medicine pack: spoken-word fixes for jargon the speech recognizer mishears.
+name: medicine
+terms:
+sternocleidomastoid; trapezius; latissimus dorsi; pectoralis major; rhomboid; gastrocnemius; quadriceps; sartorius
+gluteus maximus; iliopsoas; supraspinatus; infraspinatus; biceps brachii; triceps brachii; brachioradialis; flexor carpi radialis
+rectus abdominis; erector spinae; psoas major; piriformis; metacarpal; phalanges; fibula; calcaneus
+metatarsal; manubrium; xiphoid process; zygomatic bone; acetabulum; ischium; pubic symphysis; intervertebral disc
+foramen magnum; sella turcica; olecranon; styloid process; epicondyle; trochanter; periosteum; osteoblast
+osteoclast; osteocyte; osteomyelitis; osteopenia; duodenum; jejunum; epididymis; vas deferens
+seminal vesicle; endometrium; myometrium; parathyroid; bronchiole; mediastinum; pericardium; myocardium
+endocardium; epicardium; vena cava; sinoatrial node; atrioventricular node; bundle of His; Purkinje fibers; circle of Willis
+dura mater; pia mater; cerebrospinal fluid; trigeminal nerve; sphincter of Oddi; ampulla of Vater; retroperitoneum; melanocyte
+keratinocyte; Langerhans cell; Merkel cell; Kupffer cell; Meissner corpuscle; Pacinian corpuscle; islets of Langerhans; choroid
+vitreous humor; aqueous humor; eustachian tube; semicircular canals; tachycardia; atrial fibrillation; myocardial infarction; angina pectoris
+cardiomyopathy; endocarditis; pericarditis; myocarditis; atherosclerosis; arteriosclerosis; thrombophlebitis; deep vein thrombosis
+pulmonary embolism; pleural effusion; pneumothorax; bronchiectasis; sarcoidosis; pulmonary fibrosis; hemoptysis; hypercapnia
+tachypnea; thoracentesis; bronchoscopy; gastroenteritis; cholecystitis; cholelithiasis; cholangitis; pancreatitis
+diverticulitis; diverticulosis; ulcerative colitis; Crohn's disease; celiac disease; dysphagia; hematemesis; intussusception
+volvulus; sigmoidoscopy; cholecystectomy; colectomy; gastrectomy; laparotomy; paracentesis; Whipple procedure
+Barrett's esophagus; gastroesophageal reflux; Helicobacter pylori; Clostridioides difficile; nephritis; glomerulonephritis; pyelonephritis; nephrolithiasis
+hydronephrosis; nephrotic syndrome; hemodialysis; azotemia; cystoscopy; lithotripsy; prostatectomy; hypothyroidism
+hyperthyroidism; Hashimoto's thyroiditis; Graves' disease; Cushing's syndrome; Addison's disease; acromegaly; pheochromocytoma; hyperparathyroidism
+hypoglycemia; hyperglycemia; ketoacidosis; polydipsia; polyphagia; thyroidectomy; encephalopathy
+subarachnoid hemorrhage; subdural hematoma; epidural hematoma; Parkinson's disease; Alzheimer's disease; Huntington's disease; amyotrophic lateral sclerosis; Guillain-Barré syndrome
+myasthenia gravis; Bell's palsy; radiculopathy; dysarthria; hemiparesis; hemiplegia; Babinski sign; Glasgow Coma Scale
+electroencephalogram; lumbar puncture; craniotomy; Tourette syndrome; trigeminal neuralgia; Marfan syndrome; Turner syndrome; Klinefelter syndrome
+Von Willebrand disease; Hodgkin's lymphoma; thrombocytopenia; leukopenia; neutropenia; polycythemia; pancytopenia; reticulocyte
+prothrombin time; erythrocyte sedimentation rate; creatine kinase; lactate dehydrogenase; alanine aminotransferase; aspartate aminotransferase; alkaline phosphatase; lipid panel
+basic metabolic panel; blood urea nitrogen; C-reactive protein; Coombs test; Pap smear; Papanicolaou; ultrasonography; coronary artery bypass
+cardioversion; fluoroscopy; immunohistochemistry; sphygmomanometer; otoscope; ophthalmoscope; laryngoscope; venipuncture
+phlebotomy; auscultation; McBurney's point; Murphy's sign; Kernig's sign; Brudzinski's sign; Rovsing's sign; Homans' sign
+Trendelenburg position; Valsalva maneuver; Heimlich maneuver; Apgar score; Romberg test; Cheyne-Stokes respiration; Kussmaul breathing; Korotkoff sounds
+Raynaud's phenomenon; Sjögren's syndrome; lupus erythematosus; ankylosing spondylitis; scleroderma; vasculitis; Kawasaki disease; Stevens-Johnson syndrome
+Tay-Sachs disease; Gaucher disease; Wilson's disease; Paget's disease; Duchenne muscular dystrophy; Ehlers-Danlos syndrome; Prader-Willi syndrome; Angelman syndrome
+Dupuytren's contracture; Osgood-Schlatter disease; spondylolisthesis; anterior cruciate ligament; plantar fasciitis; arthroscopy; arthroplasty; laminectomy
+discectomy; adenocarcinoma; oophorectomy; preeclampsia; eclampsia; amniocentesis; episiotomy; placenta previa
+polycystic ovary syndrome; dysmenorrhea; menorrhagia; colposcopy; idiopathic; iatrogenic; nosocomial; sequelae
+contraindication; macular degeneration; retinopathy; otitis media; necrotizing fasciitis; schistosomiasis
+common:
+patient patients symptoms symptom diagnosis diagnostic treatment chronic acute disease disorder syndrome
+clinical doctor physician hospital surgery surgical therapy dose medical condition infection blood
+heart lung liver kidney muscle bone pain test tests exam examination risk
+severe mild history nurse care emergency screening disorders complications

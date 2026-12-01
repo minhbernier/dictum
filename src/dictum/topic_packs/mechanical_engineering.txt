@@ -1,0 +1,47 @@
+# mechanical engineering subject pack
+name: mechanical engineering
+terms:
+Mohr's circle; Reynolds number; Prandtl number; Nusselt number; Grashof number; Rayleigh number
+Mach number; Froude number; Weber number; Biot number; Péclet number; Strouhal number
+Knudsen number; Stanton number; Schmidt number; Sherwood number; Navier–Stokes equations; Euler–Bernoulli beam
+Timoshenko beam; Castigliano's theorem; Maxwell–Betti theorem; moment distribution; Hardy Cross method; Poisson's ratio
+Young's modulus; shear modulus; bulk modulus; von Mises stress; Tresca criterion; Rankine theory
+Griffith criterion; Paris law; Wöhler curve; Goodman diagram; Soderberg line
+Gerber line; Miner's rule; Basquin; Charpy impact test; Izod test; Rockwell hardness
+Brinell hardness; Vickers hardness; Knoop hardness; Shore hardness; viscoelastic; Maxwell model
+Kelvin–Voigt model; anisotropic; isotropic; orthotropic; elastomer; thermoplastic
+thermoset; martensite; austenite; pearlite; bainite; cementite
+austenitizing; annealing; normalizing; quenching; tempering; carburizing
+nitriding; case hardening; induction hardening; precipitation hardening; work hardening; Bauschinger effect
+dislocation; Burgers vector; polycrystalline; grain boundary; Hall–Petch relationship; Lüders bands
+yield point; Saint-Venant's principle; Mohr–Coulomb; Terzaghi; Proctor test; Atterberg limits
+geotechnical; geosynthetic; piezometer; Darcy's law; Manning's equation; Chézy equation
+Hazen–Williams equation; Darcy–Weisbach equation; Colebrook equation; Moody chart; Venturi meter; Pitot tube
+orifice plate; rotameter; manometer; Bourdon gauge; spillway; cavitation
+water hammer; Joukowsky equation; Blasius solution; Kármán vortex street; Coandă effect; Magnus effect
+Stokes' law; Couette flow; Poiseuille flow; Hagen–Poiseuille; turbulent; Newtonian fluid
+non-Newtonian; rheology; pseudoplastic; thixotropic; dilatant; Bingham plastic
+incompressible; isentropic; Rankine cycle; Carnot cycle; Otto cycle; Brayton cycle
+Kelvin–Planck statement; Clausius statement; exergy; psychrometric; Joule–Thomson effect; Fourier's law
+Stefan–Boltzmann law; emissivity; radiosity; view factor; thermal conductivity; lumped capacitance
+heat exchanger; shell-and-tube; regenerator; involute; epicyclic; planetary gearbox
+helical gear; bevel gear; hypoid gear; worm gear; backlash; Oldham coupling
+universal joint; Cardan joint; constant-velocity joint; Geneva mechanism; ratchet; Scotch yoke
+Watt linkage; four-bar linkage; Grashof condition; Ackermann steering; Stewart platform; Belleville washer
+Acme thread; Whitworth thread; buttress thread; Woodruff key; Hertzian contact; elastohydrodynamic
+tribology; Stribeck curve; Petroff equation; journal bearing; babbitt; sprag clutch
+flywheel; Pelton wheel; Francis turbine; Kaplan turbine; Archimedes screw; turbomachinery
+impeller; centrifugal pump; axial-flow; broaching; reaming; honing
+lapping; electrical discharge machining; electrochemical machining; stereolithography; selective laser sintering; fused deposition modeling
+sintering; die casting; investment casting; forging; hydroforming; swaging
+brazing; soldering; tolerancing; Taguchi method; Ishikawa diagram; eigenfrequency
+modal analysis; Rayleigh–Ritz method; Lagrangian mechanics; D'Alembert's principle; Coriolis force; Euler angles
+gimbal; gyroscope; precession; nutation; Duffing oscillator; Mathieu equation
+Holzer method; Dunkerley's method; Campbell diagram; Lanchester damper; tuned mass damper; finite element analysis
+Galerkin method; Rayleigh damping; Newmark method; free-body diagram; Varignon's theorem; centroid
+radius of gyration; parallel axis theorem; Warren truss; Pratt truss; Vierendeel truss; Gerber beam
+reinforced concrete; prestressed; shotcrete; pozzolan; Portland cement; Euler buckling
+slenderness ratio; Johnson's formula; Rankine–Gordon formula; Perry–Robertson; torsion; warping
+shear center; Winkler foundation; Boussinesq
+common:
+stress strain torque beam beams pressure flow shaft gear gears bearing bearings spring springs load loads thermodynamics heat temperature fluid fluids steel welding machining tolerance stiffness deflection fatigue vibration friction lubrication piston cylinder engine turbine pump valve pipe truss column concrete bolt thread

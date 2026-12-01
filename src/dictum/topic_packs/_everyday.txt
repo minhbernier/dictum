@@ -1,0 +1,61 @@
+# Everyday words (topics.py). A phrase made only of these was said as it was heard: "can you"
+# is not Canopus, "as well" is not Haskell. Base forms; topics.py also tries them without a
+# common ending (-s, -ed, -ing, -ly, -er, -est). Kept to the words nearly every sentence uses:
+# a rarer word next to them ("icon value", "rhyme on sum") is what marks a mishearing.
+a an the this that these those there here it its i me my mine myself you your yours yourself
+he him his she her hers we us our ours they them their theirs who whom whose what which when
+where why how and or but nor so yet for of to in on at by with from into onto out up down over
+under off about above below between through during before after again against until while
+because since although though if unless than then as is am are was were be been being have has
+had having do does did doing done will would shall should can could may might must not no yes
+yeah yep nope ok okay oh um uh well just also too very really quite pretty much many more most
+less least few some any all both each every either neither one two three four five six seven
+eight nine ten first second third last next other another same such own only even still ever
+never always often sometimes maybe probably actually basically literally definitely kind sort
+lot bit thing things stuff something anything nothing everything someone anyone everyone
+nobody somebody everybody way ways time times day days week weeks month months year years
+today tomorrow yesterday now later soon already right left back front side top bottom end
+start part place point people person man woman guy guys kid kids friend friends work works
+life home house room world number numbers name word words question questions answer answers
+problem problems idea ideas reason fact case example sense mind money job game games school
+class test tests page pages line lines list file files app code text video image images photo
+photos picture post posts message email call phone screen button link site website account
+go goes going gone went get gets getting got gotten make makes making made take takes taking
+took taken come comes coming came see sees seeing saw seen look looks looking looked know
+knows knowing knew known think thinks thinking thought want wants wanted need needs needed
+use uses using used find finds finding found give gives giving gave given tell tells telling
+told say says saying said talk talks talking talked ask asks asking asked try tries trying
+tried put puts putting keep keeps keeping kept let lets letting seem seems feel feels felt
+show shows showing showed shown mean means meant help helps helped turn turns turned run
+runs running ran move moves moved live lives play plays played read reads reading write
+writes writing wrote written send sends sending sent add adds adding added change changes
+changing changed check checks checking checked open opens opened close closes closed set
+sets setting pull push fix fixes fixing fixed build builds building built create creates
+created update updates updated delete remove test like likes liked love loves hate believe
+understand remember forget happen happens happened start starts started stop stops stopped
+finish finished wait waits waiting leave leaves leaving stay stays bring brings buy buys
+bought sell sells sold pay pays paid spend cut hold holds follow follows learn learns learned
+watch watches watched listen hear hears heard speak speaks spoke eat eats drink sleep walk
+sit stand fall win lose lost meet met care matter matters deal guess hope wish plan plans
+sure good great best better bad worse worst nice fine cool big small little large long short
+high low new old young early late fast slow quick easy hard simple different similar whole
+full empty real true false wrong correct possible important main current recent able ready
+free clear enough far near away together alone almost around along across inside outside
+without within toward upon per via instead rather whether either however anyway though
+thanks thank please sorry hello hey hi bye welcome mr mrs dr dont doesnt didnt cant couldnt
+wont wouldnt shouldnt isnt arent wasnt werent havent hasnt hadnt im ive id ill youre youve
+youll hes shes its were weve theyre theyve thats theres whats lets gonna wanna gotta kinda
+sorta ain function functions version versions model models information session agent agents
+project projects prompt prompts chat browser
+alright whatever obviously else system systems type types rest half course cause cuz minute
+minutes hour hours couple figure figured content note notes space access switch bunch supposed
+study form assume record continue related cost situation value hundred thousand million
+specific specifically copy business human hand power term terms company break level process
+amount table price actual general focus middle order result total difference percent common
+practice plus minus zero eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen
+nineteen twenty thirty forty fifty sixty seventy eighty ninety monday tuesday wednesday
+thursday friday saturday sunday morning night tonight bro dude shit fucking fuck damn hell
+honestly especially eventually otherwise somewhere once twice double extra final basic proper
+properly easier bigger smaller weird crazy super fully useful online local save print pop
+research product style status review voice sound audio color size weight story map tool item
+error task section title box bar hit drop load step steps head age car food water

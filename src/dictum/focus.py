@@ -1,5 +1,5 @@
-"""What surrounds a dictation: the app, its window, the field's text, its project, and the
-words on screen. Read once as a dictation starts, on its own thread, so nothing waits on
+"""What surrounds a dictation: the app, its window, the field's text, its project, the words
+on screen and the subject they are about (topics.py). Read once as a dictation starts, on its own thread, so nothing waits on
 it; fixes use whatever has arrived. Never stored. Field text and the words that sound like
 what was said go to the fixing model: Gemma on this Mac, or Sonnet when it isn't loaded.
 
@@ -162,6 +162,8 @@ class Focus:
     project: Path | None = None
     screen_words: tuple[str, ...] = ()
     name_words: tuple[str, ...] = ()   # names verified on screen, for [cleanup] rescue_names (rescue.py)
+    topic: str = ""                    # the subject the window is full of, for [cleanup] topic_terms (topics.py)
+    learned: tuple[str, ...] = ()      # words learned from earlier screens, for [cleanup] learn_screen_terms (seen.py)
 
 
 def window_title(pid: int) -> str:
@@ -295,16 +297,22 @@ def request_screen_access() -> bool:
 
 
 def read_screen_words(pid: int) -> tuple[str, ...]:
-    """OCR of the frontmost window, words only. The image is deleted as soon as it is read."""
+    """OCR of the frontmost window, words only."""
+    return unique_words(read_screen_text(pid))
+
+
+def read_screen_text(pid: int) -> str:
+    """OCR of the frontmost window, a line per line read. The image is deleted as soon as it
+    is read. "" without Screen Recording, without a window, or when the read fails."""
     try:
         import Foundation
         import Vision
 
         if not screen_access():
-            return ()
+            return ""
         wid = _front_window_id(pid)
         if wid is None:
-            return ()
+            return ""
         with tempfile.TemporaryDirectory(prefix="dictum-") as tmp:
             os.chmod(tmp, 0o700)
             image = os.path.join(tmp, "w.png")
@@ -316,17 +324,34 @@ def read_screen_words(pid: int) -> tuple[str, ...]:
                 Foundation.NSURL.fileURLWithPath_(image), None)
             handler.performRequests_error_([request], None)
             lines = [o.topCandidates_(1)[0].string() for o in (request.results() or [])]
-        return unique_words(" ".join(lines))
+        return "\n".join(lines)
     except Exception:
         log.exception("focus: screen read failed")
-        return ()
+        return ""
 
 
 def unique_words(text: str) -> tuple[str, ...]:
     return tuple(dict.fromkeys(_WORD.findall(text)))[:MAX_SCREEN_WORDS]
 
 
-def capture(*, read_screen: bool = True) -> Focus:
+NO_LEARNING_APPS = PERSONAL_APPS | WORK_APPS | EMAIL_APPS | {"Thunderbird", "FaceTime", "Zoom", "zoom.us"}
+# a messaging or mail site in a browser tab's title
+_NO_LEARNING_TITLE = re.compile(
+    r"\b(whatsapp|messenger|telegram|discord|instagram|slack|teams|signal|imessage|messages|gmail|"
+    r"outlook|inbox|mail|linkedin|facebook|snapchat|tiktok|x\.com|twitter)\b", re.IGNORECASE)
+
+
+def learn_from(app: str, title: str) -> bool:
+    """Whether this window's words may be learned: not a conversation or a mailbox, whose
+    unknown words are other people's names, and not a browser tab that can't be named."""
+    if app in NO_LEARNING_APPS or is_email(app, title):
+        return False
+    if app in BROWSERS:
+        return bool(title.strip()) and not _NO_LEARNING_TITLE.search(title)
+    return True
+
+
+def capture(*, read_screen: bool = True, topic_terms: bool = True, learn_terms: bool = False) -> Focus:
     from AppKit import NSWorkspace
 
     from . import injector      # here, not at the top: config imports this module for its app lists
@@ -347,14 +372,37 @@ def capture(*, read_screen: bool = True) -> Focus:
         time.sleep(ELECTRON_SETTLE_S)   # off the key thread: the user is still speaking
         state = injector.field_state()
     before, after, selected = state if state else ("", "", "")
-    words = read_screen_words(pid) if read_screen else ()
+    seen = read_screen_text(pid) if read_screen else ""
+    words = unique_words(seen)
+    # The picture was taken after the title was read: learn from it only if the same window,
+    # and no password field, is in front now.
+    steady = learn_terms and not injector.secure_input_active() and window_title(pid) == title
+    from . import topics
     from .rescue import name_words
 
+    # what is in view, not the whole document: the field around the caret, and the window
+    topic = topics.detect("\n".join([title, before[-FIELD_CHARS:], after[:FIELD_CHARS],
+                                     selected[:FIELD_CHARS], seen])) if topic_terms else ""
     return Focus(name, title, before[-FIELD_CHARS:], after[:FIELD_CHARS], selected[:FIELD_CHARS],
                  project_from_title(title, editor_workspaces(name)),
                  unique_words(" ".join([before, after, selected, " ".join(words)])),
                  name_words(title, before[-FIELD_CHARS:], after[:FIELD_CHARS], selected[:FIELD_CHARS],
-                            words, name))
+                            words, name),
+                 topic, _learned(name, title, words, topic, steady) if learn_terms else ())
+
+
+def _learned(app: str, title: str, words: tuple[str, ...], topic: str, steady: bool) -> tuple[str, ...]:
+    """Counts this window's unknown words (seen.py) and returns the ones learned so far."""
+    try:
+        from . import seen, topics
+
+        store, subjects = seen.default(), topics.names(topic)
+        if steady and learn_from(app, title):
+            store.observe(words, subjects)
+        return store.terms(subjects)
+    except Exception:
+        log.exception("focus: learned words unavailable")
+        return ()
 
 
 def sound_alikes(dictated: str, on_screen: tuple[str, ...], limit: int = MAX_HINT_WORDS) -> list[str]:
@@ -384,11 +432,22 @@ def app_style(app: str, title: str, styles: dict[str, str]) -> str:
     return _STYLES.get(styles.get(style_kind(app, title), ""), "")
 
 
-def build_hints(focus: Focus | None, dictated: str, styles: dict[str, str]) -> str:
-    if focus is None:
-        return ""
-    parts = [app_style(focus.app, focus.title, styles)]
+def word_hints(focus: Focus, dictated: str) -> list[str]:
+    """What the screen says about spelling: its words that sound like what was said, and the
+    terms of the subject it is about (topics.py) and the words learned from earlier screens
+    (seen.py), which need not be on screen."""
+    from . import topics
+
+    parts = []
     words = sound_alikes(dictated, focus.screen_words)
     if words:
         parts.append("Words on screen: " + ", ".join(words))
+    parts.append(topics.hint(dictated, focus.topic, focus.learned))
+    return [p for p in parts if p]
+
+
+def build_hints(focus: Focus | None, dictated: str, styles: dict[str, str]) -> str:
+    if focus is None:
+        return ""
+    parts = [app_style(focus.app, focus.title, styles), *word_hints(focus, dictated)]
     return " ".join(p for p in parts if p)

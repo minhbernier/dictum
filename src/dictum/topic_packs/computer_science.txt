@@ -1,0 +1,51 @@
+# Subject pack: computer science (programming, algorithms, systems, databases, web, DevOps)
+name: computer science
+terms:
+Dijkstra's algorithm; Bellman-Ford algorithm; Floyd-Warshall algorithm; Kruskal's algorithm; Prim's algorithm; Tarjan's algorithm
+Kosaraju's algorithm; Knuth-Morris-Pratt; Rabin-Karp; Boyer-Moore; Aho-Corasick; Ford-Fulkerson
+Edmonds-Karp; Hopcroft-Karp; Fisher-Yates shuffle; Levenshtein distance; Hamming distance; Huffman coding
+Karatsuba algorithm; Kadane's algorithm; Floyd's cycle detection; Needleman-Wunsch; Smith-Waterman; Fibonacci heap
+Fibonacci sequence; Turing machine; Turing complete; Church-Turing thesis; lambda calculus; Boolean algebra
+Karnaugh map; De Morgan's laws; Von Neumann architecture; Big O notation; asymptotic; amortized
+polynomial time; NP-complete; NP-hard; heuristic; backtracking; memoization
+tabulation; divide and conquer; dynamic programming; greedy algorithm; topological sort; quicksort
+mergesort; heapsort; radix sort; red-black tree; AVL tree; segment tree
+Fenwick tree; bloom filter; skip list; bipartite; isomorphism; combinatorial
+heapify; dequeue; enqueue; iterator; coroutine; currying
+functor; idempotent; singleton; decorator; dependency injection; inversion of control
+refactoring; metaprogramming; deserialization; marshalling; endianness; bitwise
+bitmask; opcode; disassembler; transpiler; abstract syntax tree
+garbage collection; segmentation fault; malloc; dereference; dangling pointer; buffer overflow
+undefined behavior; semaphore; deadlock; livelock; race condition; thread safety
+spinlock; containerization; syscall; microkernel; daemon; bootloader
+regular expression; Unicode; checksum; bcrypt; asymmetric; Diffie-Hellman
+SQL injection; Kubernetes; kubectl; Docker; Docker Compose; Terraform
+Ansible; Jenkins; Prometheus; Grafana; HAProxy; Cloudflare
+RabbitMQ; Memcached; Elasticsearch; Cassandra; MongoDB; DynamoDB
+PostgreSQL; MariaDB; SQLite; Supabase; Firebase; Prisma
+SQLAlchemy; normalization; denormalization; sharding; CAP theorem; eventual consistency
+idempotency; microservices; GraphQL; WebSocket; webhook; protobuf
+observability; GitHub; rebase; cherry-pick; monorepo; VS Code
+IntelliJ; Homebrew; Webpack; ESLint; Node.js; TypeScript
+Kotlin; Haskell; Erlang; Elixir; Clojure; Prolog
+Smalltalk; Django; FastAPI; Laravel; Symfony; Spring Boot
+Next.js; Svelte; Tailwind; jQuery; WebAssembly; Electron
+Flutter; Xamarin; Arch Linux; Raspberry Pi; Arduino; Vercel
+Pulumi; Datadog; Twilio; Pytest; Cypress; Playwright
+Cloudflare Workers; Wireshark; Valgrind; virtualenv; Johnson's algorithm; Borůvka's algorithm
+Christofides algorithm; Jarvis march; Ukkonen's algorithm; Damerau-Levenshtein; Jaro-Winkler; Nagle's algorithm
+Paxos; Byzantine fault tolerance; Merkle tree; Lamport clock; dining philosophers; cuckoo hashing
+Kerberos; ZooKeeper; OpenSSL; WireGuard; Tailscale; Traefik
+Logstash; Fluentd; Gatsby; Pydantic; Uvicorn; Gunicorn
+Celery; ngrok; tmux; ripgrep; PowerShell; Hadoop
+Airflow; ClickHouse; CockroachDB; Gradle; Maven; Vagrant
+Kibana; mypy; Subversion; Rustacean; Pythonic; Euclidean algorithm
+Sieve of Eratosthenes; Tower of Hanoi; Hamiltonian path; Eulerian path; Chomsky hierarchy; Backus-Naur form
+Kolmogorov complexity; Shannon entropy
+common:
+compile runtime query thread debug debugger syntax codebase repository
+commit algorithm recursion stack heap pointer binary compiler interpreter
+bytecode backend frontend framework library dependency deploy deployment container
+cluster endpoint cache latency schema index exception parameter argument
+iterate loop boolean integer array hash refactor script terminal
+shell kernel protocol socket bandwidth

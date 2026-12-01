@@ -1,0 +1,53 @@
+name: statistics
+terms:
+Kolmogorov-Smirnov test; Anderson-Darling test; Shapiro-Wilk test; Jarque-Bera test
+Lilliefors test; Mann-Whitney U test; Wilcoxon signed-rank test; Kruskal-Wallis test
+Friedman test; Jonckheere-Terpstra test; McNemar's test; Cochran's Q test; Fisher's exact test
+Barnard's exact test; Welch's t-test; Student's t-test; Breusch-Pagan test
+Breusch-Godfrey test; Durbin-Watson statistic; Ljung-Box test; Dickey-Fuller test
+Levene's test; Bartlett's test; Brown-Forsythe test; Tukey's HSD; Bonferroni correction
+Scheffé's method; Dunnett's test; Holm-Bonferroni; Benjamini-Hochberg; Hosmer-Lemeshow test
+Cook's distance; Mahalanobis distance; Kaplan-Meier estimator; Nelson-Aalen estimator
+Cox proportional hazards; Rao-Blackwell theorem; Lehmann-Scheffé theorem; Cramér-Rao bound
+Cramér's V; Spearman's rho; Kendall's tau; Cohen's kappa; Cohen's d; Simpson's paradox
+Yates's correction; Bessel's correction; Chebyshev's inequality; Markov's inequality
+Jensen's inequality; Slutsky's theorem; Kullback-Leibler divergence
+Akaike information criterion; Bayesian information criterion; Gauss-Markov theorem
+Gibbs sampling; Metropolis-Hastings; Markov chain Monte Carlo; Hamiltonian Monte Carlo
+Box-Cox transformation; Box-Jenkins; Neyman-Pearson lemma; Fisher information; Wald test
+Hotelling's T-squared; Grubbs' test; Cronbach's alpha; Šidák correction; Kalman filter
+Poisson distribution; Bernoulli distribution; Weibull distribution; Pareto distribution
+Cauchy distribution; Gaussian distribution; Fréchet distribution; Benford's law
+Student's t-distribution; hypergeometric distribution; heteroscedasticity; heteroskedasticity
+homoscedasticity; heteroscedastic; homoscedastic; multicollinearity; autocorrelation
+autoregressive; cointegration; stationarity; nonparametric; semiparametric; kurtosis; skewness
+leptokurtic; platykurtic; mesokurtic; bimodal; multimodal; unimodal; quantile; quartile
+interquartile range; percentile; decile; studentized residuals; estimator; estimand
+unbiased estimator; consistent estimator; sufficient statistic; ancillary statistic
+maximum likelihood; posterior distribution; prior distribution; conjugate prior
+credible interval; Bayesian; frequentist; bootstrap; jackknife; permutation test
+stratified sampling; cluster sampling; randomization; confounding; confounder; covariate
+covariance; collinearity; regularization; lasso regression; ridge regression; elastic net
+logistic regression; Poisson regression; ordinal regression; probit; MANOVA; ANCOVA
+factorial design; Latin square; randomized block design; split-plot design; crossover design
+fractional factorial; pseudoreplication; counterbalancing; placebo-controlled; double-blind
+intention-to-treat; significance level; confidence interval
+null hypothesis; alternative hypothesis; effect size; sampling distribution; standard error
+degrees of freedom; chi-squared; chi-square test; F-distribution; binomial distribution
+geometric distribution; multivariate normal; log-normal; exponential distribution
+gamma distribution; beta distribution; negative binomial; zero-inflated; overdispersion
+underdispersion; quantile-quantile plot; residual plot; martingale; ergodic; Markov chain
+conditional probability; principal component analysis; factor analysis; discriminant analysis
+cluster analysis; dendrogram; multidimensional scaling; canonical correlation
+hierarchical model; multilevel model; mixed-effects model; generalized linear model
+adjusted R-squared; coefficient of determination; coefficient of variation; censoring
+survival analysis; hazard ratio; odds ratio; relative risk; likelihood ratio
+receiver operating characteristic; propensity score; regression discontinuity; heterogeneity
+meta-analysis; p-hacking; multiple comparisons; false discovery rate; familywise error rate
+imputation; bootstrapping; Lagrange multiplier
+common:
+sample variance hypothesis regression distribution deviation correlation estimate probability
+significance confidence variable residual coefficient parameter population inference statistic
+statistics randomized null hypotheses independent dependent likelihood posterior prior
+treatment predictor expected observed normality skewed variability estimation inferential
+descriptive hypothesized

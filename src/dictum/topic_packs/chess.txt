@@ -1,0 +1,23 @@
+name: chess
+terms:
+Sicilian Defense; Najdorf Variation; Dragon Variation; Scheveningen Variation; Sveshnikov Variation; Taimanov Variation; Alapin Variation; Caro-Kann Defense
+French Defense; Winawer Variation; Nimzo-Indian Defense; King's Indian Defense; Queen's Indian Defense; Bogo-Indian Defense; Old Indian Defense; Grünfeld Defense
+Benoni Defense; Benko Gambit; Budapest Gambit; Dutch Defense; Slav Defense; Semi-Slav Defense; Queen's Gambit; Queen's Gambit Declined
+Queen's Gambit Accepted; Tarrasch Defense; Catalan Opening; Réti Opening; English Opening; Bird Opening; Ruy Lopez; Berlin Defense
+Marshall Attack; Italian Game; Giuoco Piano; Evans Gambit; Two Knights Defense; Scotch Game; Four Knights Game; Vienna Game
+King's Gambit; Petrov Defense; Philidor Defense; Pirc Defense; Alekhine Defense; Scandinavian Defense; Modern Defense; London System
+Colle System; Trompowsky Attack; Torre Attack; Veresov Attack; Nimzowitsch Defense; Smith-Morra Gambit; Fried Liver Attack; Albin Countergambit
+Falkbeer Countergambit; Blackmar-Diemer Gambit; Sämisch Variation; Chigorin Defense; zugzwang; zwischenzug; fianchetto
+en passant; desperado; prophylaxis; J'adoube; Blitzkrieg; Kriegspiel; skewer; discovered attack
+deflection; overloading; interference; clearance sacrifice; windmill; smothered mate; back-rank mate; Légal's mate
+Scholar's mate; Fool's mate; Philidor's legacy; Anastasia's mate; Arabian mate; Boden's mate; Epaulette mate
+Damiano's mate; perpetual check; fortress; opposition; triangulation; Lucena position; underpromotion; outpost
+isolated pawn; doubled pawns; passed pawn; backward pawn; pawn chain; pawn storm; bishop pair; exchange sacrifice
+positional sacrifice; Maróczy Bind; Botvinnik; Smyslov; Carlsen; Kasparov; Karpov; Fischer
+Spassky; Petrosian; Capablanca; Alekhine; Lasker; Steinitz; Morphy; Anderssen
+Philidor; Nimzowitsch; Tarrasch; Korchnoi; Kramnik; Topalov; Ivanchuk; Nakamura
+Caruana; Firouzja; Gukesh; Ding Liren; Nepomniachtchi; Aronian; Grischuk; Mamedyarov
+Stockfish; Leela Chess Zero; AlphaZero; Fischer Random; Candidates Tournament; simultaneous exhibition; endgame tablebase; Kalashnikov Variation
+Rossolimo Variation; Closed Sicilian; Alapin; Rauzer; Velimirović; Yugoslav Attack; Richter-Rauzer; Keres Attack
+common:
+pawn pawns bishop bishops knight knights rook rooks queen checkmate opening openings endgame middlegame gambit defense variation grandmaster tournament sacrifice rank file castling stalemate blunder tactic tactics engine rating resign player board square squares

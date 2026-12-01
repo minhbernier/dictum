@@ -1,0 +1,41 @@
+name: exercise science
+terms:
+# upper body muscles
+pectoralis major; pectoralis minor; latissimus dorsi; trapezius; rhomboids; deltoid; infraspinatus; supraspinatus; subscapularis; teres major; teres minor
+rotator cuff; serratus anterior; sternocleidomastoid; biceps brachii; brachialis; brachioradialis; triceps brachii
+# core and hip
+rectus abdominis; transversus abdominis; external obliques; erector spinae; quadratus lumborum; multifidus; iliopsoas; psoas major; iliacus
+gluteus maximus; gluteus medius; gluteus minimus; piriformis; adductor magnus; adductor longus
+# legs
+quadriceps; rectus femoris; vastus lateralis; vastus medialis; vastus intermedius; hamstrings; biceps femoris; semitendinosus; semimembranosus
+gastrocnemius; soleus; tibialis anterior; tibialis posterior; peroneus longus; fibularis
+# bones, joints, connective tissue
+clavicle; scapula; humerus; fibula; patella; sacrum; vertebrae; lumbar spine; thoracic spine; cervical spine; acromion
+acromioclavicular; glenohumeral; scapulothoracic; sacroiliac; Achilles tendon; patellar tendon; anterior cruciate ligament; meniscus; plantar fascia; iliotibial band
+tendinopathy; rhabdomyolysis; sarcopenia; osteoporosis
+# movement terms
+dorsiflexion; plantarflexion; hyperextension; supination; pronation; abduction; adduction; external rotation; internal rotation; scapular retraction; protraction
+lordosis; kyphosis; scoliosis; valgus; anterior pelvic tilt; proprioception; neuromuscular
+# exercise physiology
+hypertrophy; sarcoplasmic hypertrophy; myofibrillar hypertrophy; myofibril; sarcomere; sarcoplasm; myosin; satellite cells; motor unit; muscle spindle; Golgi tendon organ
+eccentric; concentric; isometric; isotonic; isokinetic; plyometric; calisthenics; anaerobic; aerobic; glycolysis; glycolytic; glycogen; phosphocreatine; lactate threshold
+mitochondrial biogenesis; supercompensation; periodization; mesocycle; microcycle; macrocycle; progressive overload
+Karvonen formula; Tabata; time under tension
+# exercises and equipment
+deadlift; Romanian deadlift; sumo deadlift; Jefferson deadlift; stiff-leg deadlift; barbell; dumbbell; kettlebell
+goblet squat; Bulgarian split squat; hack squat; Zercher squat; pistol squat
+hip thrust; glute bridge; Nordic curl; Turkish get-up
+overhead press; Arnold press; Pallof press
+lat pulldown; face pull; Pendlay row
+Zottmann curl; preacher curl; skull crusher; tricep pushdown
+pec deck; cable crossover; dumbbell flye; lateral raise
+clean and jerk; power clean; hang clean; snatch; kettlebell swing; muscle-up; handstand push-up
+dragon flag; Russian twist; Copenhagen plank; planche; front lever
+superset; rest-pause; cluster set; myo-reps; powerlifting
+# sports nutrition
+creatine monohydrate; whey isolate; casein; leucine; isoleucine; glutamine; citrulline malate; arginine; beta-alanine; taurine; betaine
+maltodextrin; dextrose; electrolytes; sodium bicarbonate; beetroot; glycemic index; macronutrients; micronutrients; basal metabolic rate
+ketogenic; ketosis; carb cycling; intermittent fasting; lipolysis; gluconeogenesis; anabolism; catabolism; nitrogen balance; refeed; recomposition
+bioimpedance; DEXA scan; hydrostatic weighing; skinfold calipers; glycogen loading
+common:
+reps sets muscle muscles squat squats bench workout workouts gym lifting lift weight weights training protein exercise exercises strength cardio calories carbs fats biceps triceps abs glutes quads calves chest shoulders lats traps soreness gains bulking cutting recovery stretch warmup

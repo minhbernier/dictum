@@ -218,6 +218,8 @@ learn_notice = {learn_notice}   # how a learned word is announced: "pill" (a toa
 raw_keeps_dictionary = {raw_keeps_dictionary}   # a dictation pasted as heard (Shift with the key, or Redo Last As > As Heard) still gets your dictionary's spellings; false = exactly the transcript. The "raw" level always uses the dictionary: it is one of its rules
 read_screen = {read_screen}      # OCR the front window for spelling hints (needs Screen Recording; only words that sound like what you said reach the fixing model)
 rescue_names = {rescue_names}   # short dictations (up to 4 words): fix a misheard name to the spelling visible in the window title, the field or on screen (needs read_screen for on-screen words); never in password fields
+topic_terms = {topic_terms}     # when the window is about a technical subject (math, physics, chemistry, programming, medicine, law, finance and a dozen more; read from the field, the title and the read_screen OCR, so a picture of a formula counts), that subject's terms that sound like what you said go to the fixing model as possible mishearings ("icon value" may be eigenvalue), even when the term isn't on screen
+learn_screen_terms = {learn_screen_terms}     # remember the unknown words seen in your windows (a product, a drug, a library, a surname) once they have shown up on three separate occasions, and offer them the same way from then on. Kept in ~/.local/share/dictum/seen-terms.json on this Mac; messaging and mail apps are never read for it
 tag_files = {tag_files}        # in VS Code-family editors, a project file's name becomes @path
 press_enter = {press_enter}      # saying "press enter" as the last words sends the message
 # Live typing ([injection] method = "live")
@@ -509,6 +511,8 @@ class Config:
     press_enter: bool = True
     read_screen: bool = True
     rescue_names: bool = False
+    topic_terms: bool = True
+    learn_screen_terms: bool = True
     tag_files: bool = True
     style_personal: str = "casual"
     style_work: str = "default"
@@ -609,6 +613,8 @@ class Config:
             raw_keeps_dictionary=v.flag("cleanup", "raw_keeps_dictionary", True),
             read_screen=v.flag("cleanup", "read_screen", True),
             rescue_names=v.flag("cleanup", "rescue_names", False),
+            topic_terms=v.flag("cleanup", "topic_terms", True),
+            learn_screen_terms=v.flag("cleanup", "learn_screen_terms", True),
             tag_files=v.flag("cleanup", "tag_files", True),
             press_enter=v.flag("cleanup", "press_enter", True),
             live_polish=v.flag("cleanup", "live_polish", True),
@@ -747,6 +753,8 @@ class Config:
             press_enter=str(self.press_enter).lower(),
             read_screen=str(self.read_screen).lower(),
             rescue_names=str(self.rescue_names).lower(),
+            topic_terms=str(self.topic_terms).lower(),
+            learn_screen_terms=str(self.learn_screen_terms).lower(),
             tag_files=str(self.tag_files).lower(),
             style_personal=json.dumps(self.style_personal, ensure_ascii=False),
             style_work=json.dumps(self.style_work, ensure_ascii=False),
